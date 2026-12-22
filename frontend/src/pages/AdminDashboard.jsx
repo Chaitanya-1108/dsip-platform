@@ -75,11 +75,6 @@ export default function AdminDashboard({ user, onOpenAuth }) {
     fetchMetrics(adminPasscode.trim());
   };
 
-  const handleQuickUnlock = () => {
-    setAdminPasscode('DSIP-MASTER-ADMIN-2026');
-    fetchMetrics('DSIP-MASTER-ADMIN-2026');
-  };
-
   const handleDiagnose = async (e) => {
     e.preventDefault();
     if (!testUrl.trim()) return;
@@ -171,24 +166,8 @@ export default function AdminDashboard({ user, onOpenAuth }) {
             </button>
           </form>
 
-          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '16px', borderTop: '1px solid var(--border-color)', paddingTop: '20px' }}>
-            <button
-              onClick={handleQuickUnlock}
-              style={{
-                background: 'rgba(234, 179, 8, 0.1)',
-                border: '1px solid rgba(234, 179, 8, 0.25)',
-                color: '#facc15',
-                padding: '8px 16px',
-                borderRadius: '8px',
-                fontSize: '0.78rem',
-                fontWeight: '600',
-                cursor: 'pointer'
-              }}
-            >
-              Quick-Fill Owner Passcode
-            </button>
-
-            {!user && onOpenAuth && (
+          {!user && onOpenAuth && (
+            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', borderTop: '1px solid var(--border-color)', paddingTop: '20px' }}>
               <button
                 onClick={onOpenAuth}
                 style={{
@@ -203,8 +182,8 @@ export default function AdminDashboard({ user, onOpenAuth }) {
               >
                 Sign In as Admin
               </button>
-            )}
-          </div>
+            </div>
+          )}
         </div>
       </div>
     );
