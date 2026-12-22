@@ -363,7 +363,7 @@ export default function ResearchPaperDetails() {
           Use these exact mathematical representations directly in Section III (Methodology & Mathematical Formulation) of your research paper:
         </p>
 
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(480px, 1fr))', gap: '16px' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 300px), 1fr))', gap: '16px' }}>
           {/* Shannon Entropy */}
           <div style={{ background: 'rgba(15, 23, 42, 0.8)', padding: '18px', borderRadius: '10px', border: '1px solid rgba(255, 255, 255, 0.08)' }}>
             <div style={{ fontSize: '0.8rem', fontWeight: '800', color: '#38bdf8', marginBottom: '6px' }}>
@@ -439,7 +439,7 @@ export default function ResearchPaperDetails() {
           </button>
         </div>
 
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(340px, 1fr))', gap: '16px' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))', gap: '16px' }}>
           {/* Category 1: Backend & Core Frameworks */}
           <div style={{ background: 'rgba(15, 23, 42, 0.7)', padding: '18px', borderRadius: '10px', border: '1px solid rgba(59, 130, 246, 0.3)' }}>
             <div style={{ fontSize: '0.85rem', fontWeight: '800', color: '#38bdf8', marginBottom: '10px', display: 'flex', alignItems: 'center', gap: '6px' }}>

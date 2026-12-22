@@ -55,8 +55,8 @@ export default function App() {
       {/* Main Content Area */}
       <main style={{ flex: '1' }}>
         {inspectedAnalysis ? (
-          <div style={{ maxWidth: '1080px', margin: '0 auto', padding: '32px 24px' }}>
-            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '8px' }}>
+          <div className="page-container" style={{ maxWidth: '1080px', margin: '0 auto', padding: '32px 24px' }}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '8px', flexWrap: 'wrap', gap: '8px' }}>
               <span style={{ fontSize: '0.85rem', fontWeight: '700', color: '#38bdf8' }}>INSPECTING ASSESSMENT</span>
               <button
                 onClick={() => setInspectedAnalysis(null)}
@@ -93,7 +93,7 @@ export default function App() {
         color: '#64748b',
         fontSize: '0.82rem'
       }}>
-        <div style={{ maxWidth: '1240px', margin: '0 auto', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '12px' }}>
+        <div className="footer-inner">
           <div>
             <b>Digital Safety Intelligence Platform (DSIP)</b> • Master Integrated Security System
           </div>

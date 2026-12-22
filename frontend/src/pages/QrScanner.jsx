@@ -42,7 +42,7 @@ export default function QrScanner() {
   };
 
   return (
-    <div style={{ maxWidth: '1080px', margin: '0 auto', padding: '32px 24px' }}>
+    <div className="page-container" style={{ maxWidth: '1080px', margin: '0 auto', padding: '32px 24px' }}>
       {/* Header */}
       <div style={{ marginBottom: '28px' }}>
         <div style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', color: '#f59e0b', fontWeight: '700', fontSize: '0.85rem' }}>

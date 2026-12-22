@@ -40,7 +40,7 @@ export default function PdfScanner() {
   };
 
   return (
-    <div style={{ maxWidth: '1080px', margin: '0 auto', padding: '32px 24px' }}>
+    <div className="page-container" style={{ maxWidth: '1080px', margin: '0 auto', padding: '32px 24px' }}>
       {/* Header */}
       <div style={{ marginBottom: '28px' }}>
         <div style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', color: '#10b981', fontWeight: '700', fontSize: '0.85rem' }}>

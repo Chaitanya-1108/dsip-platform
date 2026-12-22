@@ -59,9 +59,9 @@ export default function Dashboard({ onViewAnalysis }) {
   const totalScans = Math.max(summary.total_analyses, 1);
 
   return (
-    <div style={{ maxWidth: '1280px', margin: '0 auto', padding: '32px 24px' }}>
+    <div className="page-container" style={{ maxWidth: '1280px', margin: '0 auto', padding: '32px 24px' }}>
       {/* Title & Refresh */}
-      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '28px' }}>
+      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '28px', flexWrap: 'wrap', gap: '12px' }}>
         <div>
           <h1 style={{ fontSize: '1.8rem', display: 'flex', alignItems: 'center', gap: '10px' }}>
             <Activity size={24} color="#38bdf8" />
@@ -136,7 +136,7 @@ export default function Dashboard({ onViewAnalysis }) {
       {/* Middle Section: Risk Distribution & Type Breakdown */}
       <div style={{
         display: 'grid',
-        gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))',
+        gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))',
         gap: '20px',
         marginBottom: '28px'
       }}>

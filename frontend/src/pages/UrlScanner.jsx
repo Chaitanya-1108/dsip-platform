@@ -37,7 +37,7 @@ export default function UrlScanner() {
   };
 
   return (
-    <div style={{ maxWidth: '1080px', margin: '0 auto', padding: '32px 24px' }}>
+    <div className="page-container" style={{ maxWidth: '1080px', margin: '0 auto', padding: '32px 24px' }}>
       {/* Header */}
       <div style={{ marginBottom: '28px' }}>
         <div style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', color: '#3b82f6', fontWeight: '700', fontSize: '0.85rem' }}>
@@ -64,7 +64,7 @@ export default function UrlScanner() {
               className="input-field"
               value={url}
               onChange={(e) => setUrl(e.target.value)}
-              style={{ flex: '1', minWidth: '280px' }}
+              style={{ flex: '1', minWidth: 'min(100%, 240px)' }}
             />
             <button
               type="submit"

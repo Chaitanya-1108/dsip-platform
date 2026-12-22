@@ -218,7 +218,7 @@ export default function AdminDashboard({ user, onOpenAuth }) {
   const telem = metrics?.operational_telemetry || {};
 
   return (
-    <div style={{ maxWidth: '1280px', margin: '0 auto', padding: '36px 24px' }}>
+    <div className="page-container" style={{ maxWidth: '1280px', margin: '0 auto', padding: '36px 24px' }}>
       {/* Top Banner / Header */}
       <div style={{
         display: 'flex',
@@ -440,7 +440,7 @@ export default function AdminDashboard({ user, onOpenAuth }) {
       {/* CONFUSION MATRIX & MODEL HYPERPARAMETERS */}
       <div style={{
         display: 'grid',
-        gridTemplateColumns: 'repeat(auto-fit, minmax(480px, 1fr))',
+        gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 340px), 1fr))',
         gap: '24px',
         marginBottom: '32px'
       }}>
@@ -462,7 +462,7 @@ export default function AdminDashboard({ user, onOpenAuth }) {
 
           <div style={{
             display: 'grid',
-            gridTemplateColumns: '1fr 1fr',
+            gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 135px), 1fr))',
             gap: '16px',
             marginTop: '12px'
           }}>
@@ -558,7 +558,7 @@ export default function AdminDashboard({ user, onOpenAuth }) {
             <Sliders size={20} color="#38bdf8" />
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '12px' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 140px), 1fr))', gap: '12px' }}>
             <div style={{ background: 'rgba(30, 41, 59, 0.5)', padding: '12px 14px', borderRadius: '8px' }}>
               <div style={{ fontSize: '0.72rem', color: '#94a3b8' }}>Ensemble Algorithm</div>
               <div style={{ fontSize: '0.86rem', fontWeight: '700', color: '#e2e8f0', marginTop: '2px' }}>
@@ -749,7 +749,7 @@ export default function AdminDashboard({ user, onOpenAuth }) {
             onChange={(e) => setTestUrl(e.target.value)}
             placeholder="Enter URL to extract feature vectors (e.g., https://paypal-security-verify.com/login)..."
             className="input-field"
-            style={{ flex: '1', minWidth: '300px' }}
+            style={{ flex: '1', minWidth: 'min(100%, 240px)' }}
           />
           <button
             type="submit"

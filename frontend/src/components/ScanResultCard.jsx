@@ -72,7 +72,7 @@ export default function ScanResultCard({ result, onReset }) {
           </h2>
         </div>
 
-        <div style={{ display: 'flex', gap: '10px' }}>
+        <div className="mobile-action-row" style={{ display: 'flex', gap: '10px', flexWrap: 'wrap' }}>
           <button className="btn btn-secondary" onClick={handleExportJson} title="Export Raw JSON">
             <FileCode size={16} />
             JSON
@@ -93,7 +93,7 @@ export default function ScanResultCard({ result, onReset }) {
       {/* Main Grid: Gauge & Overview */}
       <div style={{
         display: 'grid',
-        gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
+        gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 240px), 1fr))',
         gap: '24px',
         marginBottom: '28px',
         alignItems: 'center'

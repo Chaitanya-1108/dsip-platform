@@ -56,7 +56,7 @@ export default function History({ onViewAnalysis }) {
   };
 
   return (
-    <div style={{ maxWidth: '1280px', margin: '0 auto', padding: '32px 24px' }}>
+    <div className="page-container" style={{ maxWidth: '1280px', margin: '0 auto', padding: '32px 24px' }}>
       {/* Header */}
       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '28px', flexWrap: 'wrap', gap: '12px' }}>
         <div>
@@ -110,7 +110,7 @@ export default function History({ onViewAnalysis }) {
           </div>
 
           {/* Search Bar */}
-          <form onSubmit={handleSearchSubmit} style={{ display: 'flex', gap: '8px', minWidth: '280px', flex: '1', maxWidth: '400px' }}>
+          <form onSubmit={handleSearchSubmit} style={{ display: 'flex', gap: '8px', minWidth: 0, flex: '1 1 220px', maxWidth: '400px', width: '100%' }}>
             <input
               type="text"
               placeholder="Search reference or ID..."

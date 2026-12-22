@@ -41,6 +41,11 @@
   box-sizing: border-box;
 }
 
+html, body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
 body {
   font-family: var(--font-sans);
   background-color: var(--bg-primary);
@@ -226,4 +231,225 @@ h1, h2, h3, h4, h5, h6 {
 }
 .pulse-glow {
   animation: pulseSlow 3s infinite ease-in-out;
+}
+
+/* =========================================================
+   Responsive Layout & Mobile Navigation
+   ========================================================= */
+.navbar-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(9, 13, 22, 0.88);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border-color);
+  padding: 0 24px;
+}
+
+.navbar-inner {
+  max-width: 1360px;
+  margin: 0 auto;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.desktop-nav {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  overflow-x: auto;
+  max-width: 820px;
+  padding: 4px 0;
+  scrollbar-width: none;
+}
+.desktop-nav::-webkit-scrollbar {
+  display: none;
+}
+
+.desktop-auth {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.mobile-menu-btn {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  background: rgba(30, 41, 59, 0.75);
+  border: 1px solid var(--border-color);
+  color: #e2e8f0;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.mobile-drawer {
+  display: none;
+}
+
+.quick-scan-form {
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(99, 102, 241, 0.3);
+}
+
+.quick-scan-form .btn {
+  white-space: nowrap;
+}
+
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+}
+
+.footer-inner {
+  max-width: 1240px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* Tablet & smaller desktop: collapse horizontal nav into hamburger menu */
+@media (max-width: 1080px) {
+  .desktop-nav,
+  .desktop-auth {
+    display: none;
+  }
+
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
+
+  .mobile-drawer {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 12px 0 20px 0;
+    border-top: 1px solid var(--border-color);
+    max-height: calc(100vh - 64px);
+    overflow-y: auto;
+  }
+
+  .navbar-header {
+    padding: 0 16px;
+  }
+
+  .navbar-inner {
+    height: 64px;
+  }
+}
+
+/* Mobile phones */
+@media (max-width: 768px) {
+  body {
+    background-attachment: scroll;
+  }
+
+  .page-container {
+    padding: 24px 16px !important;
+  }
+
+  .glass-card,
+  .card {
+    padding: 18px !important;
+    border-radius: 14px;
+  }
+
+  .quick-scan-form {
+    padding: 10px !important;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .quick-scan-form .input-field {
+    padding: 12px 14px !important;
+    font-size: 0.95rem !important;
+  }
+
+  .quick-scan-form .btn {
+    width: 100%;
+    padding: 12px 18px !important;
+  }
+
+  .dropzone {
+    padding: 28px 16px;
+  }
+
+  .btn {
+    padding: 10px 14px;
+    font-size: 0.84rem;
+  }
+
+  .brand-subtitle {
+    display: none;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    text-align: center;
+    gap: 8px;
+  }
+
+  h1 {
+    line-height: 1.2 !important;
+    word-break: break-word;
+  }
+
+  /* Ensure long URLs / code blocks never break mobile width */
+  p, span, td, th, li, div {
+    overflow-wrap: anywhere;
+  }
+
+  table {
+    font-size: 0.78rem !important;
+  }
+
+  table th,
+  table td {
+    padding: 9px 6px !important;
+    overflow-wrap: normal;
+  }
+
+  .mobile-action-row {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .mobile-action-row .btn {
+    flex: 1 1 auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar-header {
+    padding: 0 12px;
+  }
+
+  .page-container {
+    padding: 20px 12px !important;
+  }
+
+  .glass-card,
+  .card {
+    padding: 14px !important;
+  }
+
+  .mobile-hide-xs {
+    display: none !important;
+  }
 }

@@ -106,7 +106,7 @@ export default function Home({ onNavigate }) {
   ];
 
   return (
-    <div style={{ padding: '40px 24px', maxWidth: '1240px', margin: '0 auto' }}>
+    <div className="page-container" style={{ padding: '40px 24px', maxWidth: '1240px', margin: '0 auto' }}>
       {/* Hero Section */}
       <div style={{ textAlign: 'center', maxWidth: '850px', margin: '0 auto 48px auto' }}>
         <div style={{
@@ -127,7 +127,7 @@ export default function Home({ onNavigate }) {
         </div>
 
         <h1 style={{
-          fontSize: 'clamp(2.4rem, 5vw, 3.8rem)',
+          fontSize: 'clamp(1.85rem, 6vw, 3.6rem)',
           fontWeight: '800',
           lineHeight: '1.15',
           background: 'linear-gradient(135deg, #ffffff 30%, #94a3b8 100%)',
@@ -144,14 +144,7 @@ export default function Home({ onNavigate }) {
         </p>
 
         {/* Quick Scanner Bar */}
-        <form onSubmit={handleQuickAnalyze} className="glass-card" style={{
-          padding: '8px',
-          display: 'flex',
-          alignItems: 'center',
-          gap: '8px',
-          boxShadow: '0 10px 35px rgba(0, 0, 0, 0.5)',
-          border: '1px solid rgba(99, 102, 241, 0.3)'
-        }}>
+        <form onSubmit={handleQuickAnalyze} className="glass-card quick-scan-form">
           <input
             type="text"
             placeholder="Paste suspicious URL or message here for instant threat triage..."
@@ -237,7 +230,7 @@ export default function Home({ onNavigate }) {
 
         <div style={{
           display: 'grid',
-          gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))',
+          gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))',
           gap: '20px'
         }}>
           {modules.map((mod) => {

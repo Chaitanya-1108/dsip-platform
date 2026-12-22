@@ -3,7 +3,7 @@ import { BookOpen, Shield, Cpu, Code, CheckCircle, Database } from 'lucide-react
 
 export default function Documentation() {
   return (
-    <div style={{ maxWidth: '1080px', margin: '0 auto', padding: '32px 24px' }}>
+    <div className="page-container" style={{ maxWidth: '1080px', margin: '0 auto', padding: '32px 24px' }}>
       <div style={{ marginBottom: '32px' }}>
         <div style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', color: '#38bdf8', fontWeight: '700', fontSize: '0.85rem' }}>
           <BookOpen size={16} />
