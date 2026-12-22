@@ -267,9 +267,7 @@ python -m pytest tests/ -v
 ## 📄 License & Authors
 
 - **Project Name**: Digital Safety Intelligence Platform (DSIP)
-- **Lead Developer & Researcher**: Chaitanya et al.
+- **Lead Developer & Researcher**: Chaitanya Deshpande.
 - **License**: MIT License - Free for academic research, extension, and commercial adaptation.
 
 ---
-
-*Built with ❤️ using Python, Flask, Scikit-Learn, OpenCV, Tesseract OCR, PyMuPDF, React, and Vite.*
