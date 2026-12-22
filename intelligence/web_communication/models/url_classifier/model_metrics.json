@@ -1,0 +1,83 @@
+{
+  "model_type": "RandomForestClassifier",
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1_score": 1.0,
+  "confusion_matrix": [
+    [
+      240,
+      0
+    ],
+    [
+      0,
+      240
+    ]
+  ],
+  "feature_names": [
+    "length_url",
+    "length_domain",
+    "length_path",
+    "count_dots",
+    "count_hyphens",
+    "count_underscores",
+    "count_slashes",
+    "count_question",
+    "count_equal",
+    "count_at",
+    "count_percent",
+    "count_digits",
+    "count_letters",
+    "count_subdomains",
+    "is_ip",
+    "is_shortened",
+    "has_suspicious_tld",
+    "suspicious_keyword_count",
+    "is_unusual_port",
+    "entropy",
+    "is_https",
+    "has_punycode"
+  ],
+  "top_feature_importances": [
+    [
+      "entropy",
+      0.2159
+    ],
+    [
+      "suspicious_keyword_count",
+      0.1197
+    ],
+    [
+      "length_url",
+      0.1099
+    ],
+    [
+      "has_suspicious_tld",
+      0.107
+    ],
+    [
+      "is_https",
+      0.075
+    ],
+    [
+      "length_domain",
+      0.0725
+    ],
+    [
+      "length_path",
+      0.063
+    ],
+    [
+      "count_digits",
+      0.0613
+    ],
+    [
+      "count_letters",
+      0.0608
+    ],
+    [
+      "count_dots",
+      0.0345
+    ]
+  ]
+}
