@@ -165,25 +165,6 @@ export default function AdminDashboard({ user, onOpenAuth }) {
               {loading ? 'Validating...' : 'Unlock Owner Dashboard'}
             </button>
           </form>
-
-          {!user && onOpenAuth && (
-            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', borderTop: '1px solid var(--border-color)', paddingTop: '20px' }}>
-              <button
-                onClick={onOpenAuth}
-                style={{
-                  background: 'transparent',
-                  border: '1px solid var(--border-color)',
-                  color: '#94a3b8',
-                  padding: '8px 16px',
-                  borderRadius: '8px',
-                  fontSize: '0.78rem',
-                  cursor: 'pointer'
-                }}
-              >
-                Sign In as Admin
-              </button>
-            </div>
-          )}
         </div>
       </div>
     );
