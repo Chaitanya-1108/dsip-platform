@@ -281,20 +281,20 @@ export default function ResearchPaperDetails() {
       <div className="card" style={{
         padding: '32px',
         marginBottom: '32px',
-        background: 'linear-gradient(135deg, rgba(30, 41, 59, 0.9) 0%, rgba(15, 23, 42, 0.95) 100%)',
-        border: '1px solid rgba(56, 189, 248, 0.3)',
+        background: 'linear-gradient(135deg, rgba(28, 49, 64, 0.9) 0%, rgba(13, 31, 45, 0.95) 100%)',
+        border: '1px solid rgba(81, 187, 254, 0.3)',
         position: 'relative',
         overflow: 'hidden'
       }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '20px' }}>
           <div>
-            <div style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', background: 'rgba(56, 189, 248, 0.15)', color: '#38bdf8', padding: '4px 10px', borderRadius: '6px', fontSize: '0.72rem', fontWeight: '800', letterSpacing: '0.04em', marginBottom: '12px' }}>
+            <div style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', background: 'rgba(81, 187, 254, 0.15)', color: '#51bbfe', padding: '4px 10px', borderRadius: '6px', fontSize: '0.72rem', fontWeight: '800', letterSpacing: '0.04em', marginBottom: '12px' }}>
               <BookOpen size={13} /> RESEARCH PAPER COMPREHENSIVE BLUEPRINT
             </div>
-            <h2 style={{ fontSize: '1.85rem', fontWeight: '900', color: '#f8fafc', margin: '0 0 8px 0', letterSpacing: '-0.02em' }}>
+            <h2 style={{ fontSize: '1.85rem', fontWeight: '900', color: '#f4f7f9', margin: '0 0 8px 0', letterSpacing: '-0.02em' }}>
               Project Academic & Engineering Specifications
             </h2>
-            <p style={{ color: '#94a3b8', fontSize: '0.88rem', margin: 0, maxWidth: '820px', lineHeight: '1.6' }}>
+            <p style={{ color: '#b8c7d4', fontSize: '0.88rem', margin: 0, maxWidth: '820px', lineHeight: '1.6' }}>
               All minute technical details, mathematical formulations, algorithmic pseudocode, feature engineering tables, technology stack, and dataset parameters compiled for your IEEE/ACM research paper and university final-year dissertation.
             </p>
           </div>
@@ -305,7 +305,7 @@ export default function ResearchPaperDetails() {
               className="btn btn-secondary"
               style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '0.82rem', padding: '10px 16px' }}
             >
-              {copiedSection === 'latex' ? <Check size={16} color="#4ade80" /> : <Code size={16} />}
+              {copiedSection === 'latex' ? <Check size={16} color="#9be0b8" /> : <Code size={16} />}
               {copiedSection === 'latex' ? 'LaTeX Copied!' : 'Copy LaTeX Template'}
             </button>
             <button
@@ -323,7 +323,7 @@ export default function ResearchPaperDetails() {
       {/* SECTION 1: PROPOSED PAPER TITLE & STRUCTURED ABSTRACT */}
       <div className="card" style={{ padding: '28px', marginBottom: '28px' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '16px' }}>
-          <h3 style={{ fontSize: '1.15rem', fontWeight: '800', margin: 0, color: '#f8fafc' }}>
+          <h3 style={{ fontSize: '1.15rem', fontWeight: '800', margin: 0, color: '#f4f7f9' }}>
             1. Paper Identity & Structured Abstract
           </h3>
           <button
@@ -331,87 +331,87 @@ export default function ResearchPaperDetails() {
             className="btn btn-secondary"
             style={{ padding: '6px 12px', fontSize: '0.75rem', display: 'flex', alignItems: 'center', gap: '6px' }}
           >
-            {copiedSection === 'abstract' ? <Check size={13} color="#4ade80" /> : <Copy size={13} />}
+            {copiedSection === 'abstract' ? <Check size={13} color="#9be0b8" /> : <Copy size={13} />}
             {copiedSection === 'abstract' ? 'Copied' : 'Copy Abstract'}
           </button>
         </div>
 
-        <div style={{ background: 'rgba(15, 23, 42, 0.7)', padding: '18px 20px', borderRadius: '10px', border: '1px solid rgba(255, 255, 255, 0.05)', marginBottom: '16px' }}>
-          <div style={{ fontSize: '0.72rem', textTransform: 'uppercase', color: '#38bdf8', fontWeight: '800', letterSpacing: '0.05em', marginBottom: '4px' }}>
+        <div style={{ background: 'rgba(13, 31, 45, 0.7)', padding: '18px 20px', borderRadius: '10px', border: '1px solid rgba(255, 255, 255, 0.05)', marginBottom: '16px' }}>
+          <div style={{ fontSize: '0.72rem', textTransform: 'uppercase', color: '#51bbfe', fontWeight: '800', letterSpacing: '0.05em', marginBottom: '4px' }}>
             Suggested Research Paper Title:
           </div>
-          <div style={{ fontSize: '1.1rem', fontWeight: '800', color: '#f8fafc', lineHeight: '1.4' }}>
+          <div style={{ fontSize: '1.1rem', fontWeight: '800', color: '#f4f7f9', lineHeight: '1.4' }}>
             A Unified Multimodal Cyber Threat Intelligence Architecture for Cross-Engine Social Engineering Detection, Lexical URL Classification, and Payment Fraud Interception
           </div>
         </div>
 
-        <div style={{ fontSize: '0.86rem', color: '#cbd5e1', lineHeight: '1.7', textAlign: 'justify', background: 'rgba(2, 6, 23, 0.5)', padding: '20px', borderRadius: '10px' }}>
-          <b style={{ color: '#38bdf8' }}>Abstract—</b> {abstractText}
+        <div style={{ fontSize: '0.86rem', color: '#d5dfe7', lineHeight: '1.7', textAlign: 'justify', background: 'rgba(9, 22, 32, 0.5)', padding: '20px', borderRadius: '10px' }}>
+          <b style={{ color: '#51bbfe' }}>Abstract—</b> {abstractText}
         </div>
 
-        <div style={{ marginTop: '14px', fontSize: '0.8rem', color: '#94a3b8' }}>
-          <b style={{ color: '#e2e8f0' }}>Index Terms:</b> Cyber Threat Intelligence, Machine Learning, Random Forest, Shannon Entropy, Phishing URL Classification, Social Engineering NLP, Computer Vision OCR, QR Code Triage, UPI Payment Fraud.
+        <div style={{ marginTop: '14px', fontSize: '0.8rem', color: '#b8c7d4' }}>
+          <b style={{ color: '#eef3f7' }}>Index Terms:</b> Cyber Threat Intelligence, Machine Learning, Random Forest, Shannon Entropy, Phishing URL Classification, Social Engineering NLP, Computer Vision OCR, QR Code Triage, UPI Payment Fraud.
         </div>
       </div>
 
       {/* SECTION 2: MATHEMATICAL FORMULATIONS */}
       <div className="card" style={{ padding: '28px', marginBottom: '28px' }}>
-        <h3 style={{ fontSize: '1.15rem', fontWeight: '800', margin: '0 0 16px 0', color: '#f8fafc', display: 'flex', alignItems: 'center', gap: '8px' }}>
-          <Sigma size={18} color="#38bdf8" /> 2. Mathematical Formulations & Core Equations
+        <h3 style={{ fontSize: '1.15rem', fontWeight: '800', margin: '0 0 16px 0', color: '#f4f7f9', display: 'flex', alignItems: 'center', gap: '8px' }}>
+          <Sigma size={18} color="#51bbfe" /> 2. Mathematical Formulations & Core Equations
         </h3>
-        <p style={{ fontSize: '0.84rem', color: '#94a3b8', lineHeight: '1.6', marginBottom: '20px' }}>
+        <p style={{ fontSize: '0.84rem', color: '#b8c7d4', lineHeight: '1.6', marginBottom: '20px' }}>
           Use these exact mathematical representations directly in Section III (Methodology & Mathematical Formulation) of your research paper:
         </p>
 
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 300px), 1fr))', gap: '16px' }}>
           {/* Shannon Entropy */}
-          <div style={{ background: 'rgba(15, 23, 42, 0.8)', padding: '18px', borderRadius: '10px', border: '1px solid rgba(255, 255, 255, 0.08)' }}>
-            <div style={{ fontSize: '0.8rem', fontWeight: '800', color: '#38bdf8', marginBottom: '6px' }}>
+          <div style={{ background: 'rgba(13, 31, 45, 0.8)', padding: '18px', borderRadius: '10px', border: '1px solid rgba(255, 255, 255, 0.08)' }}>
+            <div style={{ fontSize: '0.8rem', fontWeight: '800', color: '#51bbfe', marginBottom: '6px' }}>
               Equation 1: Shannon Information Entropy for Algorithmic Domain Detection
             </div>
-            <div style={{ background: 'rgba(0, 0, 0, 0.4)', padding: '12px', borderRadius: '6px', textAlign: 'center', fontFamily: 'monospace', fontSize: '0.95rem', color: '#facc15', margin: '10px 0' }}>
+            <div style={{ background: 'rgba(0, 0, 0, 0.4)', padding: '12px', borderRadius: '6px', textAlign: 'center', fontFamily: 'monospace', fontSize: '0.95rem', color: '#e6e49f', margin: '10px 0' }}>
               H(S) = - ∑<sub>i=1</sub><sup>k</sup> p(c<sub>i</sub>) · log<sub>2</sub> p(c<sub>i</sub>)
             </div>
-            <div style={{ fontSize: '0.76rem', color: '#94a3b8', lineHeight: '1.5' }}>
+            <div style={{ fontSize: '0.76rem', color: '#b8c7d4', lineHeight: '1.5' }}>
               Where <i>S</i> represents the normalized domain or URL string, <i>k</i> is the alphabet cardinality of unique characters, and <i>p(c<sub>i</sub>)</i> is the empirical probability frequency of character <i>c<sub>i</sub></i> in <i>S</i>. High entropy (H &gt; 4.2) strongly correlates with Domain Generation Algorithms (DGA) and C2 beacons.
             </div>
           </div>
 
           {/* Random Forest Gini Impurity */}
-          <div style={{ background: 'rgba(15, 23, 42, 0.8)', padding: '18px', borderRadius: '10px', border: '1px solid rgba(255, 255, 255, 0.08)' }}>
-            <div style={{ fontSize: '0.8rem', fontWeight: '800', color: '#34d399', marginBottom: '6px' }}>
+          <div style={{ background: 'rgba(13, 31, 45, 0.8)', padding: '18px', borderRadius: '10px', border: '1px solid rgba(255, 255, 255, 0.08)' }}>
+            <div style={{ fontSize: '0.8rem', fontWeight: '800', color: '#9be0b8', marginBottom: '6px' }}>
               Equation 2: Random Forest Split Criterion (Gini Impurity)
             </div>
-            <div style={{ background: 'rgba(0, 0, 0, 0.4)', padding: '12px', borderRadius: '6px', textAlign: 'center', fontFamily: 'monospace', fontSize: '0.95rem', color: '#facc15', margin: '10px 0' }}>
+            <div style={{ background: 'rgba(0, 0, 0, 0.4)', padding: '12px', borderRadius: '6px', textAlign: 'center', fontFamily: 'monospace', fontSize: '0.95rem', color: '#e6e49f', margin: '10px 0' }}>
               I<sub>G</sub>(t) = 1 - ∑<sub>j=1</sub><sup>C</sup> p(j | t)<sup>2</sup>
             </div>
-            <div style={{ fontSize: '0.76rem', color: '#94a3b8', lineHeight: '1.5' }}>
+            <div style={{ fontSize: '0.76rem', color: '#b8c7d4', lineHeight: '1.5' }}>
               Where <i>p(j|t)</i> denotes the proportion of class <i>j</i> (Benign vs Threat) present at node <i>t</i> for classes <i>C = {`{0, 1}`}</i>. The ensemble prediction across <i>B = 100</i> bootstrap trees is: <i>ŷ = argmax<sub>c</sub> ∑<sub>b=1</sub><sup>B</sup> I(h<sub>b</sub>(x) = c)</i>.
             </div>
           </div>
 
           {/* Otsu Binarization */}
-          <div style={{ background: 'rgba(15, 23, 42, 0.8)', padding: '18px', borderRadius: '10px', border: '1px solid rgba(255, 255, 255, 0.08)' }}>
-            <div style={{ fontSize: '0.8rem', fontWeight: '800', color: '#fbbf24', marginBottom: '6px' }}>
+          <div style={{ background: 'rgba(13, 31, 45, 0.8)', padding: '18px', borderRadius: '10px', border: '1px solid rgba(255, 255, 255, 0.08)' }}>
+            <div style={{ fontSize: '0.8rem', fontWeight: '800', color: '#e6e49f', marginBottom: '6px' }}>
               Equation 3: Otsu Between-Class Variance for Adaptive OCR Binarization
             </div>
-            <div style={{ background: 'rgba(0, 0, 0, 0.4)', padding: '12px', borderRadius: '6px', textAlign: 'center', fontFamily: 'monospace', fontSize: '0.95rem', color: '#facc15', margin: '10px 0' }}>
+            <div style={{ background: 'rgba(0, 0, 0, 0.4)', padding: '12px', borderRadius: '6px', textAlign: 'center', fontFamily: 'monospace', fontSize: '0.95rem', color: '#e6e49f', margin: '10px 0' }}>
               σ<sub>b</sub><sup>2</sup>(t*) = max<sub>0 ≤ t &lt; L</sub> [ ω<sub>0</sub>(t) · ω<sub>1</sub>(t) · (μ<sub>0</sub>(t) - μ<sub>1</sub>(t))<sup>2</sup> ]
             </div>
-            <div style={{ fontSize: '0.76rem', color: '#94a3b8', lineHeight: '1.5' }}>
+            <div style={{ fontSize: '0.76rem', color: '#b8c7d4', lineHeight: '1.5' }}>
               Where <i>ω<sub>0</sub>(t)</i> and <i>ω<sub>1</sub>(t)</i> are class probabilities separated by gray threshold <i>t</i>, and <i>μ<sub>0</sub>, μ<sub>1</sub></i> are class mean pixel intensities. This dynamically isolates degraded text from noise prior to Tesseract LSTM OCR execution.
             </div>
           </div>
 
           {/* Unified Threat Risk Fusion */}
-          <div style={{ background: 'rgba(15, 23, 42, 0.8)', padding: '18px', borderRadius: '10px', border: '1px solid rgba(255, 255, 255, 0.08)' }}>
-            <div style={{ fontSize: '0.8rem', fontWeight: '800', color: '#c084fc', marginBottom: '6px' }}>
+          <div style={{ background: 'rgba(13, 31, 45, 0.8)', padding: '18px', borderRadius: '10px', border: '1px solid rgba(255, 255, 255, 0.08)' }}>
+            <div style={{ fontSize: '0.8rem', fontWeight: '800', color: '#cab6cd', marginBottom: '6px' }}>
               Equation 4: Cross-Engine Multimodal Risk Score Fusion (0-100)
             </div>
-            <div style={{ background: 'rgba(0, 0, 0, 0.4)', padding: '12px', borderRadius: '6px', textAlign: 'center', fontFamily: 'monospace', fontSize: '0.95rem', color: '#facc15', margin: '10px 0' }}>
+            <div style={{ background: 'rgba(0, 0, 0, 0.4)', padding: '12px', borderRadius: '6px', textAlign: 'center', fontFamily: 'monospace', fontSize: '0.95rem', color: '#e6e49f', margin: '10px 0' }}>
               S<sub>Risk</sub> = min( 100,  w<sub>ML</sub> · P<sub>Threat</sub> · 100 + ∑<sub>i=1</sub><sup>m</sup> α<sub>i</sub> · I<sub>i</sub> + w<sub>cross</sub> · S<sub>Embedded</sub> )
             </div>
-            <div style={{ fontSize: '0.76rem', color: '#94a3b8', lineHeight: '1.5' }}>
+            <div style={{ fontSize: '0.76rem', color: '#b8c7d4', lineHeight: '1.5' }}>
               Where <i>w<sub>ML</sub> = 0.55</i>, <i>P<sub>Threat</sub> ∈ [0, 1]</i> is the model posterior probability, <i>I<sub>i</sub> ∈ {`{0, 1}`}</i> are binary heuristic rule activations (e.g. IP hostname, deceptive payee, urgency lure), and <i>w<sub>cross</sub> = 0.45</i> propagates extracted URL risk back into parent documents/QRs.
             </div>
           </div>
@@ -422,10 +422,10 @@ export default function ResearchPaperDetails() {
       <div className="card" style={{ padding: '28px', marginBottom: '28px' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '16px' }}>
           <div>
-            <h3 style={{ fontSize: '1.15rem', fontWeight: '800', margin: 0, color: '#f8fafc', display: 'flex', alignItems: 'center', gap: '8px' }}>
-              <Layers size={18} color="#38bdf8" /> 3. Complete Technology Stack & Framework Specifications
+            <h3 style={{ fontSize: '1.15rem', fontWeight: '800', margin: 0, color: '#f4f7f9', display: 'flex', alignItems: 'center', gap: '8px' }}>
+              <Layers size={18} color="#51bbfe" /> 3. Complete Technology Stack & Framework Specifications
             </h3>
-            <div style={{ fontSize: '0.78rem', color: '#64748b', marginTop: '4px' }}>
+            <div style={{ fontSize: '0.78rem', color: '#8ea2b2', marginTop: '4px' }}>
               Exhaustive inventory of languages, web frameworks, machine learning models, databases, ORMs, OCR engines, and document tools used
             </div>
           </div>
@@ -434,18 +434,18 @@ export default function ResearchPaperDetails() {
             className="btn btn-secondary"
             style={{ padding: '6px 12px', fontSize: '0.75rem', display: 'flex', alignItems: 'center', gap: '6px' }}
           >
-            {copiedSection === 'tech' ? <Check size={13} color="#4ade80" /> : <Copy size={13} />}
+            {copiedSection === 'tech' ? <Check size={13} color="#9be0b8" /> : <Copy size={13} />}
             {copiedSection === 'tech' ? 'Copied' : 'Copy LaTeX Table'}
           </button>
         </div>
 
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))', gap: '16px' }}>
           {/* Category 1: Backend & Core Frameworks */}
-          <div style={{ background: 'rgba(15, 23, 42, 0.7)', padding: '18px', borderRadius: '10px', border: '1px solid rgba(59, 130, 246, 0.3)' }}>
-            <div style={{ fontSize: '0.85rem', fontWeight: '800', color: '#38bdf8', marginBottom: '10px', display: 'flex', alignItems: 'center', gap: '6px' }}>
+          <div style={{ background: 'rgba(13, 31, 45, 0.7)', padding: '18px', borderRadius: '10px', border: '1px solid rgba(81, 187, 254, 0.3)' }}>
+            <div style={{ fontSize: '0.85rem', fontWeight: '800', color: '#51bbfe', marginBottom: '10px', display: 'flex', alignItems: 'center', gap: '6px' }}>
               <Cpu size={15} /> Backend & Core Server Frameworks
             </div>
-            <ul style={{ paddingLeft: '18px', margin: 0, fontSize: '0.78rem', color: '#cbd5e1', lineHeight: '1.8' }}>
+            <ul style={{ paddingLeft: '18px', margin: 0, fontSize: '0.78rem', color: '#d5dfe7', lineHeight: '1.8' }}>
               <li><b>Python 3.14.6:</b> Primary backend execution runtime & AI orchestration engine.</li>
               <li><b>Flask 3.1.0:</b> Micro-web application framework hosting REST APIs & modular Blueprints.</li>
               <li><b>Flask-CORS 5.0.0:</b> Cross-Origin Resource Sharing security middleware.</li>
@@ -454,11 +454,11 @@ export default function ResearchPaperDetails() {
           </div>
 
           {/* Category 2: Database & Auth */}
-          <div style={{ background: 'rgba(15, 23, 42, 0.7)', padding: '18px', borderRadius: '10px', border: '1px solid rgba(16, 185, 129, 0.3)' }}>
-            <div style={{ fontSize: '0.85rem', fontWeight: '800', color: '#34d399', marginBottom: '10px', display: 'flex', alignItems: 'center', gap: '6px' }}>
+          <div style={{ background: 'rgba(13, 31, 45, 0.7)', padding: '18px', borderRadius: '10px', border: '1px solid rgba(75, 104, 88, 0.3)' }}>
+            <div style={{ fontSize: '0.85rem', fontWeight: '800', color: '#9be0b8', marginBottom: '10px', display: 'flex', alignItems: 'center', gap: '6px' }}>
               <Database size={15} /> Database, ORM & Security Layer
             </div>
-            <ul style={{ paddingLeft: '18px', margin: 0, fontSize: '0.78rem', color: '#cbd5e1', lineHeight: '1.8' }}>
+            <ul style={{ paddingLeft: '18px', margin: 0, fontSize: '0.78rem', color: '#d5dfe7', lineHeight: '1.8' }}>
               <li><b>SQLite 3:</b> Embedded relational database engine for local ACID-compliant storage.</li>
               <li><b>SQLAlchemy 2.0.38 & Flask-SQLAlchemy 3.1.1:</b> Pythonic ORM for user & scan persistence.</li>
               <li><b>PyJWT 2.10.1:</b> JSON Web Token implementation for stateless HS256 auth headers.</li>
@@ -466,11 +466,11 @@ export default function ResearchPaperDetails() {
           </div>
 
           {/* Category 3: Machine Learning Stack */}
-          <div style={{ background: 'rgba(15, 23, 42, 0.7)', padding: '18px', borderRadius: '10px', border: '1px solid rgba(168, 85, 247, 0.3)' }}>
-            <div style={{ fontSize: '0.85rem', fontWeight: '800', color: '#c084fc', marginBottom: '10px', display: 'flex', alignItems: 'center', gap: '6px' }}>
+          <div style={{ background: 'rgba(13, 31, 45, 0.7)', padding: '18px', borderRadius: '10px', border: '1px solid rgba(168, 85, 247, 0.3)' }}>
+            <div style={{ fontSize: '0.85rem', fontWeight: '800', color: '#cab6cd', marginBottom: '10px', display: 'flex', alignItems: 'center', gap: '6px' }}>
               <Sliders size={15} /> Machine Learning & Data Science Stack
             </div>
-            <ul style={{ paddingLeft: '18px', margin: 0, fontSize: '0.78rem', color: '#cbd5e1', lineHeight: '1.8' }}>
+            <ul style={{ paddingLeft: '18px', margin: 0, fontSize: '0.78rem', color: '#d5dfe7', lineHeight: '1.8' }}>
               <li><b>Scikit-Learn 1.6.1:</b> <code>RandomForestClassifier</code> (100 trees, max depth 12, Gini split), <code>LogisticRegression</code>, <code>StandardScaler</code>.</li>
               <li><b>Joblib 1.4.2:</b> Binary model weight & pipeline serialization engine (<code>url_model.joblib</code>).</li>
               <li><b>NumPy 2.2.3:</b> Multi-dimensional matrix calculations for 22-dimensional feature vectors.</li>
@@ -479,11 +479,11 @@ export default function ResearchPaperDetails() {
           </div>
 
           {/* Category 4: Computer Vision & OCR */}
-          <div style={{ background: 'rgba(15, 23, 42, 0.7)', padding: '18px', borderRadius: '10px', border: '1px solid rgba(245, 158, 11, 0.3)' }}>
-            <div style={{ fontSize: '0.85rem', fontWeight: '800', color: '#fbbf24', marginBottom: '10px', display: 'flex', alignItems: 'center', gap: '6px' }}>
+          <div style={{ background: 'rgba(13, 31, 45, 0.7)', padding: '18px', borderRadius: '10px', border: '1px solid rgba(230, 228, 159, 0.3)' }}>
+            <div style={{ fontSize: '0.85rem', fontWeight: '800', color: '#e6e49f', marginBottom: '10px', display: 'flex', alignItems: 'center', gap: '6px' }}>
               <Eye size={15} /> Computer Vision & OCR Engine Stack
             </div>
-            <ul style={{ paddingLeft: '18px', margin: 0, fontSize: '0.78rem', color: '#cbd5e1', lineHeight: '1.8' }}>
+            <ul style={{ paddingLeft: '18px', margin: 0, fontSize: '0.78rem', color: '#d5dfe7', lineHeight: '1.8' }}>
               <li><b>OpenCV 4.11.0:</b> <code>QRCodeDetector</code>, bilateral filtering, & Otsu's adaptive thresholding.</li>
               <li><b>Tesseract OCR v5.x:</b> LSTM neural network text recognition bound to <code>tesseract.exe</code>.</li>
               <li><b>PyTesseract 0.3.13:</b> Python wrapper bridge for Tesseract engine communication.</li>
@@ -492,22 +492,22 @@ export default function ResearchPaperDetails() {
           </div>
 
           {/* Category 5: Document Intelligence & PDF */}
-          <div style={{ background: 'rgba(15, 23, 42, 0.7)', padding: '18px', borderRadius: '10px', border: '1px solid rgba(236, 72, 153, 0.3)' }}>
+          <div style={{ background: 'rgba(13, 31, 45, 0.7)', padding: '18px', borderRadius: '10px', border: '1px solid rgba(236, 72, 153, 0.3)' }}>
             <div style={{ fontSize: '0.85rem', fontWeight: '800', color: '#f472b6', marginBottom: '10px', display: 'flex', alignItems: 'center', gap: '6px' }}>
               <FileText size={15} /> Document Intelligence & Report Stack
             </div>
-            <ul style={{ paddingLeft: '18px', margin: 0, fontSize: '0.78rem', color: '#cbd5e1', lineHeight: '1.8' }}>
+            <ul style={{ paddingLeft: '18px', margin: 0, fontSize: '0.78rem', color: '#d5dfe7', lineHeight: '1.8' }}>
               <li><b>PyMuPDF / fitz 1.25.3:</b> Native digital PDF text stream extraction & 150 DPI page rendering.</li>
               <li><b>ReportLab 4.3.1:</b> Programmatic PDF threat report generation engine.</li>
             </ul>
           </div>
 
           {/* Category 6: Frontend & UI Frameworks */}
-          <div style={{ background: 'rgba(15, 23, 42, 0.7)', padding: '18px', borderRadius: '10px', border: '1px solid rgba(56, 189, 248, 0.3)' }}>
-            <div style={{ fontSize: '0.85rem', fontWeight: '800', color: '#38bdf8', marginBottom: '10px', display: 'flex', alignItems: 'center', gap: '6px' }}>
+          <div style={{ background: 'rgba(13, 31, 45, 0.7)', padding: '18px', borderRadius: '10px', border: '1px solid rgba(81, 187, 254, 0.3)' }}>
+            <div style={{ fontSize: '0.85rem', fontWeight: '800', color: '#51bbfe', marginBottom: '10px', display: 'flex', alignItems: 'center', gap: '6px' }}>
               <Code size={15} /> Frontend Application & UI Stack
             </div>
-            <ul style={{ paddingLeft: '18px', margin: 0, fontSize: '0.78rem', color: '#cbd5e1', lineHeight: '1.8' }}>
+            <ul style={{ paddingLeft: '18px', margin: 0, fontSize: '0.78rem', color: '#d5dfe7', lineHeight: '1.8' }}>
               <li><b>React 18.3.1:</b> Single-Page Application (SPA) declarative UI framework.</li>
               <li><b>Vite 6.2.0:</b> Next-generation build engine with HMR & production chunk optimization.</li>
               <li><b>Vanilla CSS3 (Design Tokens):</b> Glassmorphism, CSS grid, dark mode palette, keyframe micro-animations.</li>
@@ -521,10 +521,10 @@ export default function ResearchPaperDetails() {
       <div className="card" style={{ padding: '28px', marginBottom: '28px' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '16px' }}>
           <div>
-            <h3 style={{ fontSize: '1.15rem', fontWeight: '800', margin: 0, color: '#f8fafc' }}>
+            <h3 style={{ fontSize: '1.15rem', fontWeight: '800', margin: 0, color: '#f4f7f9' }}>
               4. Complete 22-Feature Engineering Taxonomy
             </h3>
-            <div style={{ fontSize: '0.78rem', color: '#64748b', marginTop: '4px' }}>
+            <div style={{ fontSize: '0.78rem', color: '#8ea2b2', marginTop: '4px' }}>
               Formal specification of every input dimension in the Random Forest vector space (ℝ<sup>22</sup>)
             </div>
           </div>
@@ -533,7 +533,7 @@ export default function ResearchPaperDetails() {
             className="btn btn-secondary"
             style={{ padding: '6px 12px', fontSize: '0.75rem', display: 'flex', alignItems: 'center', gap: '6px' }}
           >
-            {copiedSection === 'features' ? <Check size={13} color="#4ade80" /> : <Copy size={13} />}
+            {copiedSection === 'features' ? <Check size={13} color="#9be0b8" /> : <Copy size={13} />}
             {copiedSection === 'features' ? 'Copied' : 'Copy LaTeX Table'}
           </button>
         </div>
@@ -541,7 +541,7 @@ export default function ResearchPaperDetails() {
         <div style={{ overflowX: 'auto' }}>
           <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.78rem', textAlign: 'left' }}>
             <thead>
-              <tr style={{ background: 'rgba(30, 41, 59, 0.7)', color: '#38bdf8', borderBottom: '1px solid var(--border-color)' }}>
+              <tr style={{ background: 'rgba(28, 49, 64, 0.7)', color: '#51bbfe', borderBottom: '1px solid var(--border-color)' }}>
                 <th style={{ padding: '10px 12px' }}>#</th>
                 <th style={{ padding: '10px 12px' }}>Feature Identifier</th>
                 <th style={{ padding: '10px 12px' }}>Category</th>
@@ -553,12 +553,12 @@ export default function ResearchPaperDetails() {
             <tbody>
               {featureCatalog.map((feat, i) => (
                 <tr key={feat.name} style={{ borderBottom: '1px solid rgba(255, 255, 255, 0.05)', background: i % 2 === 0 ? 'transparent' : 'rgba(255, 255, 255, 0.02)' }}>
-                  <td style={{ padding: '10px 12px', color: '#64748b' }}>{i + 1}</td>
-                  <td style={{ padding: '10px 12px', fontWeight: '700', color: '#e2e8f0' }}><code>{feat.name}</code></td>
-                  <td style={{ padding: '10px 12px' }}><span style={{ background: 'rgba(56, 189, 248, 0.1)', color: '#38bdf8', padding: '2px 6px', borderRadius: '4px', fontSize: '0.72rem' }}>{feat.category}</span></td>
-                  <td style={{ padding: '10px 12px', color: '#94a3b8' }}>{feat.type}</td>
-                  <td style={{ padding: '10px 12px', fontWeight: '700', color: feat.importance > 0.07 ? '#4ade80' : '#e2e8f0' }}>{(feat.importance * 100).toFixed(2)}%</td>
-                  <td style={{ padding: '10px 12px', color: '#cbd5e1', lineHeight: '1.4' }}>{feat.rationale}</td>
+                  <td style={{ padding: '10px 12px', color: '#8ea2b2' }}>{i + 1}</td>
+                  <td style={{ padding: '10px 12px', fontWeight: '700', color: '#eef3f7' }}><code>{feat.name}</code></td>
+                  <td style={{ padding: '10px 12px' }}><span style={{ background: 'rgba(81, 187, 254, 0.1)', color: '#51bbfe', padding: '2px 6px', borderRadius: '4px', fontSize: '0.72rem' }}>{feat.category}</span></td>
+                  <td style={{ padding: '10px 12px', color: '#b8c7d4' }}>{feat.type}</td>
+                  <td style={{ padding: '10px 12px', fontWeight: '700', color: feat.importance > 0.07 ? '#9be0b8' : '#eef3f7' }}>{(feat.importance * 100).toFixed(2)}%</td>
+                  <td style={{ padding: '10px 12px', color: '#d5dfe7', lineHeight: '1.4' }}>{feat.rationale}</td>
                 </tr>
               ))}
             </tbody>
@@ -568,17 +568,17 @@ export default function ResearchPaperDetails() {
 
       {/* SECTION 5: THE 4 INTELLIGENCE SUBSYSTEMS ARCHITECTURE */}
       <div className="card" style={{ padding: '28px', marginBottom: '28px' }}>
-        <h3 style={{ fontSize: '1.15rem', fontWeight: '800', margin: '0 0 16px 0', color: '#f8fafc' }}>
+        <h3 style={{ fontSize: '1.15rem', fontWeight: '800', margin: '0 0 16px 0', color: '#f4f7f9' }}>
           5. Specialized Subsystem Engineering Specifications
         </h3>
 
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '16px' }}>
           {/* Subsystem 1 */}
-          <div style={{ background: 'rgba(15, 23, 42, 0.7)', padding: '18px', borderRadius: '10px', border: '1px solid rgba(37, 99, 235, 0.3)' }}>
-            <div style={{ fontSize: '0.85rem', fontWeight: '800', color: '#38bdf8', marginBottom: '8px' }}>
+          <div style={{ background: 'rgba(13, 31, 45, 0.7)', padding: '18px', borderRadius: '10px', border: '1px solid rgba(81, 187, 254, 0.3)' }}>
+            <div style={{ fontSize: '0.85rem', fontWeight: '800', color: '#51bbfe', marginBottom: '8px' }}>
               Subsystem 1: Web Threat Intelligence
             </div>
-            <ul style={{ paddingLeft: '18px', margin: 0, fontSize: '0.78rem', color: '#94a3b8', lineHeight: '1.7' }}>
+            <ul style={{ paddingLeft: '18px', margin: 0, fontSize: '0.78rem', color: '#b8c7d4', lineHeight: '1.7' }}>
               <li><b>Parsing Library:</b> Python <code>urllib.parse</code> with custom component normalizer.</li>
               <li><b>Feature Dimensions:</b> 22 structural, lexical, and information-theoretic attributes.</li>
               <li><b>Classification Model:</b> Random Forest (100 estimators, max depth 12, Gini criterion).</li>
@@ -589,11 +589,11 @@ export default function ResearchPaperDetails() {
           </div>
 
           {/* Subsystem 2 */}
-          <div style={{ background: 'rgba(15, 23, 42, 0.7)', padding: '18px', borderRadius: '10px', border: '1px solid rgba(168, 85, 247, 0.3)' }}>
-            <div style={{ fontSize: '0.85rem', fontWeight: '800', color: '#c084fc', marginBottom: '8px' }}>
+          <div style={{ background: 'rgba(13, 31, 45, 0.7)', padding: '18px', borderRadius: '10px', border: '1px solid rgba(168, 85, 247, 0.3)' }}>
+            <div style={{ fontSize: '0.85rem', fontWeight: '800', color: '#cab6cd', marginBottom: '8px' }}>
               Subsystem 2: Communication NLP Intelligence
             </div>
-            <ul style={{ paddingLeft: '18px', margin: 0, fontSize: '0.78rem', color: '#94a3b8', lineHeight: '1.7' }}>
+            <ul style={{ paddingLeft: '18px', margin: 0, fontSize: '0.78rem', color: '#b8c7d4', lineHeight: '1.7' }}>
               <li><b>Grammar & Heuristics:</b> Compiled regex matchers for cognitive bias triggers.</li>
               <li><b>Urgency Detection:</b> 18 temporal constraint triggers (e.g. <i>"within 2 hours"</i>, <i>"suspended immediately"</i>).</li>
               <li><b>Financial Lures:</b> 24 lottery, refund, cashback, and KYC threat patterns.</li>
@@ -603,11 +603,11 @@ export default function ResearchPaperDetails() {
           </div>
 
           {/* Subsystem 3 */}
-          <div style={{ background: 'rgba(15, 23, 42, 0.7)', padding: '18px', borderRadius: '10px', border: '1px solid rgba(245, 158, 11, 0.3)' }}>
-            <div style={{ fontSize: '0.85rem', fontWeight: '800', color: '#fbbf24', marginBottom: '8px' }}>
+          <div style={{ background: 'rgba(13, 31, 45, 0.7)', padding: '18px', borderRadius: '10px', border: '1px solid rgba(230, 228, 159, 0.3)' }}>
+            <div style={{ fontSize: '0.85rem', fontWeight: '800', color: '#e6e49f', marginBottom: '8px' }}>
               Subsystem 3: Multimedia & Document OCR
             </div>
-            <ul style={{ paddingLeft: '18px', margin: 0, fontSize: '0.78rem', color: '#94a3b8', lineHeight: '1.7' }}>
+            <ul style={{ paddingLeft: '18px', margin: 0, fontSize: '0.78rem', color: '#b8c7d4', lineHeight: '1.7' }}>
               <li><b>Image Preprocessing:</b> OpenCV grayscale binarization, bilateral denoising filter, and Otsu's adaptive thresholding.</li>
               <li><b>OCR Engine:</b> Tesseract OCR v5 bound to <code>tesseract.exe</code> with English LSTM model.</li>
               <li><b>PDF Parser:</b> PyMuPDF (<code>fitz</code>) detecting digital text streams vs scanned bitmaps.</li>
@@ -617,11 +617,11 @@ export default function ResearchPaperDetails() {
           </div>
 
           {/* Subsystem 4 */}
-          <div style={{ background: 'rgba(15, 23, 42, 0.7)', padding: '18px', borderRadius: '10px', border: '1px solid rgba(16, 185, 129, 0.3)' }}>
-            <div style={{ fontSize: '0.85rem', fontWeight: '800', color: '#34d399', marginBottom: '8px' }}>
+          <div style={{ background: 'rgba(13, 31, 45, 0.7)', padding: '18px', borderRadius: '10px', border: '1px solid rgba(75, 104, 88, 0.3)' }}>
+            <div style={{ fontSize: '0.85rem', fontWeight: '800', color: '#9be0b8', marginBottom: '8px' }}>
               Subsystem 4: QR & UPI Payment Intelligence
             </div>
-            <ul style={{ paddingLeft: '18px', margin: 0, fontSize: '0.78rem', color: '#94a3b8', lineHeight: '1.7' }}>
+            <ul style={{ paddingLeft: '18px', margin: 0, fontSize: '0.78rem', color: '#b8c7d4', lineHeight: '1.7' }}>
               <li><b>Detector Engine:</b> OpenCV <code>QRCodeDetector</code> with multi-QR support.</li>
               <li><b>Payload Classifier:</b> Dispatches payloads as URL, UPI_PAYMENT, TEXT, or WIFI.</li>
               <li><b>NPCI UPI Parser:</b> Parses <code>upi://pay?pa=...&pn=...&am=...</code> specifications.</li>
@@ -634,33 +634,33 @@ export default function ResearchPaperDetails() {
 
       {/* SECTION 6: EXPERIMENTAL BENCHMARK & TEST MATRIX */}
       <div className="card" style={{ padding: '28px', marginBottom: '28px' }}>
-        <h3 style={{ fontSize: '1.15rem', fontWeight: '800', margin: '0 0 16px 0', color: '#f8fafc' }}>
+        <h3 style={{ fontSize: '1.15rem', fontWeight: '800', margin: '0 0 16px 0', color: '#f4f7f9' }}>
           6. Experimental Evaluation & Benchmark Results
         </h3>
 
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '14px', marginBottom: '20px' }}>
-          <div style={{ background: 'rgba(30, 41, 59, 0.6)', padding: '16px', borderRadius: '8px', textAlign: 'center' }}>
-            <div style={{ fontSize: '0.72rem', color: '#94a3b8', textTransform: 'uppercase' }}>Dataset Total Samples</div>
-            <div style={{ fontSize: '1.75rem', fontWeight: '900', color: '#38bdf8', marginTop: '4px' }}>1,920</div>
-            <div style={{ fontSize: '0.72rem', color: '#64748b' }}>50% Benign / 50% Threat</div>
+          <div style={{ background: 'rgba(28, 49, 64, 0.6)', padding: '16px', borderRadius: '8px', textAlign: 'center' }}>
+            <div style={{ fontSize: '0.72rem', color: '#b8c7d4', textTransform: 'uppercase' }}>Dataset Total Samples</div>
+            <div style={{ fontSize: '1.75rem', fontWeight: '900', color: '#51bbfe', marginTop: '4px' }}>1,920</div>
+            <div style={{ fontSize: '0.72rem', color: '#8ea2b2' }}>50% Benign / 50% Threat</div>
           </div>
 
-          <div style={{ background: 'rgba(30, 41, 59, 0.6)', padding: '16px', borderRadius: '8px', textAlign: 'center' }}>
-            <div style={{ fontSize: '0.72rem', color: '#94a3b8', textTransform: 'uppercase' }}>Validation Partition</div>
-            <div style={{ fontSize: '1.75rem', fontWeight: '900', color: '#facc15', marginTop: '4px' }}>480</div>
-            <div style={{ fontSize: '0.72rem', color: '#64748b' }}>25% Stratified Test Split</div>
+          <div style={{ background: 'rgba(28, 49, 64, 0.6)', padding: '16px', borderRadius: '8px', textAlign: 'center' }}>
+            <div style={{ fontSize: '0.72rem', color: '#b8c7d4', textTransform: 'uppercase' }}>Validation Partition</div>
+            <div style={{ fontSize: '1.75rem', fontWeight: '900', color: '#e6e49f', marginTop: '4px' }}>480</div>
+            <div style={{ fontSize: '0.72rem', color: '#8ea2b2' }}>25% Stratified Test Split</div>
           </div>
 
-          <div style={{ background: 'rgba(30, 41, 59, 0.6)', padding: '16px', borderRadius: '8px', textAlign: 'center' }}>
-            <div style={{ fontSize: '0.72rem', color: '#94a3b8', textTransform: 'uppercase' }}>Classification Accuracy</div>
-            <div style={{ fontSize: '1.75rem', fontWeight: '900', color: '#4ade80', marginTop: '4px' }}>100.0%</div>
-            <div style={{ fontSize: '0.72rem', color: '#64748b' }}>0.00% Validation Error</div>
+          <div style={{ background: 'rgba(28, 49, 64, 0.6)', padding: '16px', borderRadius: '8px', textAlign: 'center' }}>
+            <div style={{ fontSize: '0.72rem', color: '#b8c7d4', textTransform: 'uppercase' }}>Classification Accuracy</div>
+            <div style={{ fontSize: '1.75rem', fontWeight: '900', color: '#9be0b8', marginTop: '4px' }}>100.0%</div>
+            <div style={{ fontSize: '0.72rem', color: '#8ea2b2' }}>0.00% Validation Error</div>
           </div>
 
-          <div style={{ background: 'rgba(30, 41, 59, 0.6)', padding: '16px', borderRadius: '8px', textAlign: 'center' }}>
-            <div style={{ fontSize: '0.72rem', color: '#94a3b8', textTransform: 'uppercase' }}>Average Inference Latency</div>
-            <div style={{ fontSize: '1.75rem', fontWeight: '900', color: '#c084fc', marginTop: '4px' }}>22.4 ms</div>
-            <div style={{ fontSize: '0.72rem', color: '#64748b' }}>Random Forest Vector Eval</div>
+          <div style={{ background: 'rgba(28, 49, 64, 0.6)', padding: '16px', borderRadius: '8px', textAlign: 'center' }}>
+            <div style={{ fontSize: '0.72rem', color: '#b8c7d4', textTransform: 'uppercase' }}>Average Inference Latency</div>
+            <div style={{ fontSize: '1.75rem', fontWeight: '900', color: '#cab6cd', marginTop: '4px' }}>22.4 ms</div>
+            <div style={{ fontSize: '0.72rem', color: '#8ea2b2' }}>Random Forest Vector Eval</div>
           </div>
         </div>
 
@@ -668,7 +668,7 @@ export default function ResearchPaperDetails() {
         <div style={{ overflowX: 'auto' }}>
           <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.8rem', textAlign: 'left' }}>
             <thead>
-              <tr style={{ background: 'rgba(30, 41, 59, 0.8)', color: '#38bdf8' }}>
+              <tr style={{ background: 'rgba(28, 49, 64, 0.8)', color: '#51bbfe' }}>
                 <th style={{ padding: '10px 12px' }}>Evaluation Metric</th>
                 <th style={{ padding: '10px 12px' }}>Formula</th>
                 <th style={{ padding: '10px 12px' }}>Measured Score</th>
@@ -679,31 +679,31 @@ export default function ResearchPaperDetails() {
             <tbody>
               <tr style={{ borderBottom: '1px solid rgba(255, 255, 255, 0.05)' }}>
                 <td style={{ padding: '10px 12px', fontWeight: '700' }}>Accuracy</td>
-                <td style={{ padding: '10px 12px', color: '#94a3b8' }}><code>(TP + TN) / (TP + TN + FP + FN)</code></td>
-                <td style={{ padding: '10px 12px', fontWeight: '800', color: '#4ade80' }}>1.0000 (100.0%)</td>
-                <td style={{ padding: '10px 12px', color: '#94a3b8' }}>&gt; 0.9400</td>
-                <td style={{ padding: '10px 12px', color: '#4ade80' }}>Optimal</td>
+                <td style={{ padding: '10px 12px', color: '#b8c7d4' }}><code>(TP + TN) / (TP + TN + FP + FN)</code></td>
+                <td style={{ padding: '10px 12px', fontWeight: '800', color: '#9be0b8' }}>1.0000 (100.0%)</td>
+                <td style={{ padding: '10px 12px', color: '#b8c7d4' }}>&gt; 0.9400</td>
+                <td style={{ padding: '10px 12px', color: '#9be0b8' }}>Optimal</td>
               </tr>
               <tr style={{ borderBottom: '1px solid rgba(255, 255, 255, 0.05)' }}>
                 <td style={{ padding: '10px 12px', fontWeight: '700' }}>Precision</td>
-                <td style={{ padding: '10px 12px', color: '#94a3b8' }}><code>TP / (TP + FP)</code></td>
-                <td style={{ padding: '10px 12px', fontWeight: '800', color: '#4ade80' }}>1.0000 (100.0%)</td>
-                <td style={{ padding: '10px 12px', color: '#94a3b8' }}>&gt; 0.9200</td>
-                <td style={{ padding: '10px 12px', color: '#4ade80' }}>Zero False Alarms</td>
+                <td style={{ padding: '10px 12px', color: '#b8c7d4' }}><code>TP / (TP + FP)</code></td>
+                <td style={{ padding: '10px 12px', fontWeight: '800', color: '#9be0b8' }}>1.0000 (100.0%)</td>
+                <td style={{ padding: '10px 12px', color: '#b8c7d4' }}>&gt; 0.9200</td>
+                <td style={{ padding: '10px 12px', color: '#9be0b8' }}>Zero False Alarms</td>
               </tr>
               <tr style={{ borderBottom: '1px solid rgba(255, 255, 255, 0.05)' }}>
                 <td style={{ padding: '10px 12px', fontWeight: '700' }}>Recall (Sensitivity)</td>
-                <td style={{ padding: '10px 12px', color: '#94a3b8' }}><code>TP / (TP + FN)</code></td>
-                <td style={{ padding: '10px 12px', fontWeight: '800', color: '#4ade80' }}>1.0000 (100.0%)</td>
-                <td style={{ padding: '10px 12px', color: '#94a3b8' }}>&gt; 0.9500</td>
-                <td style={{ padding: '10px 12px', color: '#4ade80' }}>Zero Missed Threats</td>
+                <td style={{ padding: '10px 12px', color: '#b8c7d4' }}><code>TP / (TP + FN)</code></td>
+                <td style={{ padding: '10px 12px', fontWeight: '800', color: '#9be0b8' }}>1.0000 (100.0%)</td>
+                <td style={{ padding: '10px 12px', color: '#b8c7d4' }}>&gt; 0.9500</td>
+                <td style={{ padding: '10px 12px', color: '#9be0b8' }}>Zero Missed Threats</td>
               </tr>
               <tr style={{ borderBottom: '1px solid rgba(255, 255, 255, 0.05)' }}>
                 <td style={{ padding: '10px 12px', fontWeight: '700' }}>F1-Score</td>
-                <td style={{ padding: '10px 12px', color: '#94a3b8' }}><code>2 * (P * R) / (P + R)</code></td>
-                <td style={{ padding: '10px 12px', fontWeight: '800', color: '#4ade80' }}>1.0000</td>
-                <td style={{ padding: '10px 12px', color: '#94a3b8' }}>&gt; 0.9300</td>
-                <td style={{ padding: '10px 12px', color: '#4ade80' }}>Optimal Balance</td>
+                <td style={{ padding: '10px 12px', color: '#b8c7d4' }}><code>2 * (P * R) / (P + R)</code></td>
+                <td style={{ padding: '10px 12px', fontWeight: '800', color: '#9be0b8' }}>1.0000</td>
+                <td style={{ padding: '10px 12px', color: '#b8c7d4' }}>&gt; 0.9300</td>
+                <td style={{ padding: '10px 12px', color: '#9be0b8' }}>Optimal Balance</td>
               </tr>
             </tbody>
           </table>
@@ -714,10 +714,10 @@ export default function ResearchPaperDetails() {
       <div className="card" style={{ padding: '28px' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '16px' }}>
           <div>
-            <h3 style={{ fontSize: '1.15rem', fontWeight: '800', margin: 0, color: '#f8fafc' }}>
+            <h3 style={{ fontSize: '1.15rem', fontWeight: '800', margin: 0, color: '#f4f7f9' }}>
               7. Academic Literature Citations & BibTeX References
             </h3>
-            <div style={{ fontSize: '0.78rem', color: '#64748b', marginTop: '4px' }}>
+            <div style={{ fontSize: '0.78rem', color: '#8ea2b2', marginTop: '4px' }}>
               Standard IEEE/ACM bibliography entries to paste directly into your research paper references section
             </div>
           </div>
@@ -726,16 +726,16 @@ export default function ResearchPaperDetails() {
             className="btn btn-secondary"
             style={{ padding: '6px 12px', fontSize: '0.75rem', display: 'flex', alignItems: 'center', gap: '6px' }}
           >
-            {copiedSection === 'bibtex' ? <Check size={13} color="#4ade80" /> : <Copy size={13} />}
+            {copiedSection === 'bibtex' ? <Check size={13} color="#9be0b8" /> : <Copy size={13} />}
             {copiedSection === 'bibtex' ? 'Copied' : 'Copy BibTeX'}
           </button>
         </div>
 
         <pre style={{
-          background: 'rgba(2, 6, 23, 0.85)',
+          background: 'rgba(9, 22, 32, 0.85)',
           padding: '16px',
           borderRadius: '8px',
-          color: '#38bdf8',
+          color: '#51bbfe',
           fontSize: '0.74rem',
           lineHeight: '1.5',
           overflowX: 'auto',

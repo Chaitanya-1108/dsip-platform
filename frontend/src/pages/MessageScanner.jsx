@@ -36,16 +36,23 @@ export default function MessageScanner() {
     setResult(null);
   };
 
+  const handleNewScan = () => {
+    setResult(null);
+    setMessage('');
+    setError('');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
   return (
     <div className="page-container" style={{ maxWidth: '1080px', margin: '0 auto', padding: '32px 24px' }}>
       {/* Header */}
       <div style={{ marginBottom: '28px' }}>
-        <div style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', color: '#8b5cf6', fontWeight: '700', fontSize: '0.85rem' }}>
+        <div style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', color: '#cab6cd', fontWeight: '700', fontSize: '0.85rem' }}>
           <MessageSquare size={16} />
           MODULE 4 • COMMUNICATION THREAT INTELLIGENCE
         </div>
         <h1 style={{ fontSize: '2rem', marginTop: '6px' }}>Communication & Social Engineering Detector</h1>
-        <p style={{ color: '#94a3b8', fontSize: '0.95rem', marginTop: '4px' }}>
+        <p style={{ color: '#b8c7d4', fontSize: '0.95rem', marginTop: '4px' }}>
           Analyzes SMS, Email, and instant messaging for coercion, urgency lures, credential harvesting, and extracts embedded links for URL threat analysis.
         </p>
       </div>
@@ -53,7 +60,7 @@ export default function MessageScanner() {
       {/* Input Form Card */}
       <div className="glass-card" style={{ padding: '28px' }}>
         <form onSubmit={handleScan}>
-          <label style={{ display: 'block', fontSize: '0.85rem', fontWeight: '600', color: '#e2e8f0', marginBottom: '8px' }}>
+          <label style={{ display: 'block', fontSize: '0.85rem', fontWeight: '600', color: '#eef3f7', marginBottom: '8px' }}>
             Message Content (SMS, Email, or Chat)
           </label>
           <textarea
@@ -69,7 +76,7 @@ export default function MessageScanner() {
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '12px' }}>
             {/* Presets */}
             <div style={{ display: 'flex', alignItems: 'center', gap: '8px', flexWrap: 'wrap' }}>
-              <span style={{ fontSize: '0.78rem', color: '#64748b' }}>Test presets:</span>
+              <span style={{ fontSize: '0.78rem', color: '#8ea2b2' }}>Test presets:</span>
               <button
                 type="button"
                 className="btn btn-secondary"
@@ -116,10 +123,10 @@ export default function MessageScanner() {
           <div style={{
             marginTop: '16px',
             padding: '12px',
-            background: 'rgba(239, 68, 68, 0.12)',
-            border: '1px solid rgba(239, 68, 68, 0.3)',
+            background: 'rgba(200, 91, 116, 0.12)',
+            border: '1px solid rgba(200, 91, 116, 0.3)',
             borderRadius: '10px',
-            color: '#fca5a5',
+            color: '#ffb3c3',
             fontSize: '0.88rem'
           }}>
             {error}
@@ -129,7 +136,7 @@ export default function MessageScanner() {
 
       {/* Result Display */}
       {result && (
-        <ScanResultCard result={result} onReset={() => { setResult(null); setMessage(''); }} />
+        <ScanResultCard result={result} onReset={handleNewScan} />
       )}
     </div>
   );

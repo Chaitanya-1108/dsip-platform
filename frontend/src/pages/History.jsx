@@ -61,10 +61,10 @@ export default function History({ onViewAnalysis }) {
       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '28px', flexWrap: 'wrap', gap: '12px' }}>
         <div>
           <h1 style={{ fontSize: '1.8rem', display: 'flex', alignItems: 'center', gap: '10px' }}>
-            <HistoryIcon size={24} color="#38bdf8" />
+            <HistoryIcon size={24} color="#51bbfe" />
             Threat Analysis History
           </h1>
-          <p style={{ color: '#94a3b8', fontSize: '0.88rem', marginTop: '4px' }}>
+          <p style={{ color: '#b8c7d4', fontSize: '0.88rem', marginTop: '4px' }}>
             Comprehensive log of past submissions, extracted indicators, and downloadable security reports.
           </p>
         </div>
@@ -79,7 +79,7 @@ export default function History({ onViewAnalysis }) {
       {selectedRecord && (
         <div style={{ marginBottom: '32px' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '8px' }}>
-            <span style={{ fontSize: '0.85rem', fontWeight: '700', color: '#38bdf8' }}>INSPECTING HISTORICAL RECORD</span>
+            <span style={{ fontSize: '0.85rem', fontWeight: '700', color: '#51bbfe' }}>INSPECTING HISTORICAL RECORD</span>
             <button
               onClick={() => setSelectedRecord(null)}
               className="btn btn-secondary"
@@ -129,14 +129,14 @@ export default function History({ onViewAnalysis }) {
       {/* History Table */}
       <div className="glass-card" style={{ padding: '24px' }}>
         {historyList.length === 0 ? (
-          <div style={{ textAlign: 'center', padding: '40px', color: '#64748b' }}>
+          <div style={{ textAlign: 'center', padding: '40px', color: '#8ea2b2' }}>
             No analysis records match your filter criteria.
           </div>
         ) : (
           <div style={{ overflowX: 'auto' }}>
             <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.85rem' }}>
               <thead>
-                <tr style={{ borderBottom: '1px solid var(--border-color)', color: '#64748b', textAlign: 'left' }}>
+                <tr style={{ borderBottom: '1px solid var(--border-color)', color: '#8ea2b2', textAlign: 'left' }}>
                   <th style={{ padding: '12px 8px' }}>Date</th>
                   <th style={{ padding: '12px 8px' }}>Analysis ID</th>
                   <th style={{ padding: '12px 8px' }}>Type</th>
@@ -152,20 +152,20 @@ export default function History({ onViewAnalysis }) {
                   <tr
                     key={item.analysis_id}
                     style={{
-                      borderBottom: '1px solid rgba(148, 163, 184, 0.08)',
+                      borderBottom: '1px solid rgba(84, 106, 123, 0.08)',
                       transition: 'background 0.15s ease'
                     }}
                   >
-                    <td style={{ padding: '12px 8px', color: '#94a3b8', fontSize: '0.78rem', whiteSpace: 'nowrap' }}>
+                    <td style={{ padding: '12px 8px', color: '#b8c7d4', fontSize: '0.78rem', whiteSpace: 'nowrap' }}>
                       {new Date(item.created_at).toLocaleDateString()} {new Date(item.created_at).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}
                     </td>
-                    <td style={{ padding: '12px 8px', fontFamily: 'var(--font-mono)', color: '#38bdf8' }}>
+                    <td style={{ padding: '12px 8px', fontFamily: 'var(--font-mono)', color: '#51bbfe' }}>
                       {item.analysis_id}
                     </td>
-                    <td style={{ padding: '12px 8px', textTransform: 'uppercase', fontSize: '0.75rem', fontWeight: '700', color: '#94a3b8' }}>
+                    <td style={{ padding: '12px 8px', textTransform: 'uppercase', fontSize: '0.75rem', fontWeight: '700', color: '#b8c7d4' }}>
                       {item.analysis_type}
                     </td>
-                    <td style={{ padding: '12px 8px', maxWidth: '240px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', color: '#f1f5f9' }}>
+                    <td style={{ padding: '12px 8px', maxWidth: '240px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', color: '#f4f7f9' }}>
                       {item.input_reference}
                     </td>
                     <td style={{ padding: '12px 8px', fontWeight: '600' }}>

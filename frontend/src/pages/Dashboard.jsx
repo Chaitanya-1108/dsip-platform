@@ -39,7 +39,7 @@ export default function Dashboard({ onViewAnalysis }) {
 
   if (loading && !data) {
     return (
-      <div style={{ textAlign: 'center', padding: '100px 20px', color: '#94a3b8' }}>
+      <div style={{ textAlign: 'center', padding: '100px 20px', color: '#b8c7d4' }}>
         <RefreshCw size={32} className="pulse-glow" style={{ margin: '0 auto 16px auto' }} />
         <div>Connecting to Central Threat Telemetry...</div>
       </div>
@@ -64,10 +64,10 @@ export default function Dashboard({ onViewAnalysis }) {
       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '28px', flexWrap: 'wrap', gap: '12px' }}>
         <div>
           <h1 style={{ fontSize: '1.8rem', display: 'flex', alignItems: 'center', gap: '10px' }}>
-            <Activity size={24} color="#38bdf8" />
+            <Activity size={24} color="#51bbfe" />
             Security Intelligence Dashboard
           </h1>
-          <p style={{ color: '#94a3b8', fontSize: '0.88rem', marginTop: '4px' }}>
+          <p style={{ color: '#b8c7d4', fontSize: '0.88rem', marginTop: '4px' }}>
             Cross-module security metrics, active threat vectors, and real-time triage statistics.
           </p>
         </div>
@@ -87,49 +87,49 @@ export default function Dashboard({ onViewAnalysis }) {
         {/* Total Analyses */}
         <div className="glass-card" style={{ padding: '20px' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px' }}>
-            <span style={{ fontSize: '0.82rem', color: '#94a3b8', fontWeight: '600' }}>TOTAL ANALYSES</span>
-            <div style={{ background: 'rgba(59, 130, 246, 0.15)', padding: '8px', borderRadius: '8px' }}>
-              <Activity size={18} color="#3b82f6" />
+            <span style={{ fontSize: '0.82rem', color: '#b8c7d4', fontWeight: '600' }}>TOTAL ANALYSES</span>
+            <div style={{ background: 'rgba(81, 187, 254, 0.15)', padding: '8px', borderRadius: '8px' }}>
+              <Activity size={18} color="#51bbfe" />
             </div>
           </div>
           <div style={{ fontSize: '2rem', fontWeight: '800' }}>{summary.total_analyses}</div>
-          <div style={{ fontSize: '0.75rem', color: '#64748b', marginTop: '4px' }}>Across 5 intelligence modules</div>
+          <div style={{ fontSize: '0.75rem', color: '#8ea2b2', marginTop: '4px' }}>Across 5 intelligence modules</div>
         </div>
 
         {/* Threats Detected */}
         <div className="glass-card" style={{ padding: '20px' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px' }}>
-            <span style={{ fontSize: '0.82rem', color: '#fb923c', fontWeight: '600' }}>THREATS DETECTED</span>
-            <div style={{ background: 'rgba(249, 115, 22, 0.15)', padding: '8px', borderRadius: '8px' }}>
-              <AlertTriangle size={18} color="#f97316" />
+            <span style={{ fontSize: '0.82rem', color: '#f3b593', fontWeight: '600' }}>THREATS DETECTED</span>
+            <div style={{ background: 'rgba(224, 159, 125, 0.15)', padding: '8px', borderRadius: '8px' }}>
+              <AlertTriangle size={18} color="#e09f7d" />
             </div>
           </div>
-          <div style={{ fontSize: '2rem', fontWeight: '800', color: '#fb923c' }}>{summary.threats_detected}</div>
-          <div style={{ fontSize: '0.75rem', color: '#64748b', marginTop: '4px' }}>Phishing, fraud & malware</div>
+          <div style={{ fontSize: '2rem', fontWeight: '800', color: '#f3b593' }}>{summary.threats_detected}</div>
+          <div style={{ fontSize: '0.75rem', color: '#8ea2b2', marginTop: '4px' }}>Phishing, fraud & malware</div>
         </div>
 
         {/* Critical Alerts */}
         <div className="glass-card" style={{ padding: '20px' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px' }}>
-            <span style={{ fontSize: '0.82rem', color: '#f87171', fontWeight: '600' }}>CRITICAL ALERTS</span>
-            <div style={{ background: 'rgba(239, 68, 68, 0.15)', padding: '8px', borderRadius: '8px' }}>
-              <ShieldAlert size={18} color="#ef4444" />
+            <span style={{ fontSize: '0.82rem', color: '#ff9eb2', fontWeight: '600' }}>CRITICAL ALERTS</span>
+            <div style={{ background: 'rgba(200, 91, 116, 0.15)', padding: '8px', borderRadius: '8px' }}>
+              <ShieldAlert size={18} color="#c85b74" />
             </div>
           </div>
-          <div style={{ fontSize: '2rem', fontWeight: '800', color: '#f87171' }}>{summary.critical_threats}</div>
-          <div style={{ fontSize: '0.75rem', color: '#64748b', marginTop: '4px' }}>Immediate danger (score 76-100)</div>
+          <div style={{ fontSize: '2rem', fontWeight: '800', color: '#ff9eb2' }}>{summary.critical_threats}</div>
+          <div style={{ fontSize: '0.75rem', color: '#8ea2b2', marginTop: '4px' }}>Immediate danger (score 76-100)</div>
         </div>
 
         {/* Safe Inputs */}
         <div className="glass-card" style={{ padding: '20px' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px' }}>
-            <span style={{ fontSize: '0.82rem', color: '#34d399', fontWeight: '600' }}>SAFE INPUTS</span>
-            <div style={{ background: 'rgba(16, 185, 129, 0.15)', padding: '8px', borderRadius: '8px' }}>
-              <ShieldCheck size={18} color="#10b981" />
+            <span style={{ fontSize: '0.82rem', color: '#9be0b8', fontWeight: '600' }}>SAFE INPUTS</span>
+            <div style={{ background: 'rgba(75, 104, 88, 0.15)', padding: '8px', borderRadius: '8px' }}>
+              <ShieldCheck size={18} color="#8bc4a3" />
             </div>
           </div>
-          <div style={{ fontSize: '2rem', fontWeight: '800', color: '#34d399' }}>{summary.safe_inputs}</div>
-          <div style={{ fontSize: '0.75rem', color: '#64748b', marginTop: '4px' }}>Verified benign content</div>
+          <div style={{ fontSize: '2rem', fontWeight: '800', color: '#9be0b8' }}>{summary.safe_inputs}</div>
+          <div style={{ fontSize: '0.75rem', color: '#8ea2b2', marginTop: '4px' }}>Verified benign content</div>
         </div>
       </div>
 
@@ -145,17 +145,17 @@ export default function Dashboard({ onViewAnalysis }) {
           <h3 style={{ fontSize: '1.1rem', marginBottom: '16px' }}>Threat Severity Distribution</h3>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '14px' }}>
             {[
-              { label: 'CRITICAL (76-100)', count: risks.CRITICAL, color: '#ef4444', pct: Math.round((risks.CRITICAL / totalScans) * 100) },
-              { label: 'HIGH (51-75)', count: risks.HIGH, color: '#f97316', pct: Math.round((risks.HIGH / totalScans) * 100) },
-              { label: 'MEDIUM (26-50)', count: risks.MEDIUM, color: '#f59e0b', pct: Math.round((risks.MEDIUM / totalScans) * 100) },
-              { label: 'LOW / SAFE (0-25)', count: risks.LOW, color: '#10b981', pct: Math.round((risks.LOW / totalScans) * 100) },
+              { label: 'CRITICAL (76-100)', count: risks.CRITICAL, color: '#c85b74', pct: Math.round((risks.CRITICAL / totalScans) * 100) },
+              { label: 'HIGH (51-75)', count: risks.HIGH, color: '#e09f7d', pct: Math.round((risks.HIGH / totalScans) * 100) },
+              { label: 'MEDIUM (26-50)', count: risks.MEDIUM, color: '#e6e49f', pct: Math.round((risks.MEDIUM / totalScans) * 100) },
+              { label: 'LOW / SAFE (0-25)', count: risks.LOW, color: '#8bc4a3', pct: Math.round((risks.LOW / totalScans) * 100) },
             ].map((item, idx) => (
               <div key={idx}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.8rem', marginBottom: '4px' }}>
-                  <span style={{ color: '#e2e8f0', fontWeight: '600' }}>{item.label}</span>
-                  <span style={{ color: '#94a3b8' }}>{item.count} ({item.pct}%)</span>
+                  <span style={{ color: '#eef3f7', fontWeight: '600' }}>{item.label}</span>
+                  <span style={{ color: '#b8c7d4' }}>{item.count} ({item.pct}%)</span>
                 </div>
-                <div style={{ width: '100%', height: '8px', background: '#1e293b', borderRadius: '4px', overflow: 'hidden' }}>
+                <div style={{ width: '100%', height: '8px', background: '#243b4a', borderRadius: '4px', overflow: 'hidden' }}>
                   <div style={{
                     width: `${item.pct}%`,
                     height: '100%',
@@ -174,24 +174,24 @@ export default function Dashboard({ onViewAnalysis }) {
           <h3 style={{ fontSize: '1.1rem', marginBottom: '16px' }}>Analysis Channels</h3>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(130px, 1fr))', gap: '12px' }}>
             {[
-              { label: 'URL Intel', count: types.url, icon: Globe, color: '#3b82f6' },
-              { label: 'Messages', count: types.message, icon: MessageSquare, color: '#8b5cf6' },
-              { label: 'Images / OCR', count: types.image, icon: Image, color: '#06b6d4' },
-              { label: 'PDF Documents', count: types.pdf, icon: FileText, color: '#10b981' },
-              { label: 'QR / UPI', count: types.qr, icon: QrCode, color: '#f59e0b' },
+              { label: 'URL Intel', count: types.url, icon: Globe, color: '#51bbfe' },
+              { label: 'Messages', count: types.message, icon: MessageSquare, color: '#cab6cd' },
+              { label: 'Images / OCR', count: types.image, icon: Image, color: '#51bbfe' },
+              { label: 'PDF Documents', count: types.pdf, icon: FileText, color: '#8bc4a3' },
+              { label: 'QR / UPI', count: types.qr, icon: QrCode, color: '#e6e49f' },
             ].map((t, idx) => {
               const Icon = t.icon;
               return (
                 <div key={idx} style={{
-                  background: 'rgba(15, 23, 42, 0.6)',
+                  background: 'rgba(13, 31, 45, 0.6)',
                   padding: '16px 12px',
                   borderRadius: '12px',
                   border: '1px solid var(--border-color)',
                   textAlign: 'center'
                 }}>
                   <Icon size={20} color={t.color} style={{ margin: '0 auto 8px auto' }} />
-                  <div style={{ fontSize: '1.4rem', fontWeight: '800', color: '#f1f5f9' }}>{t.count}</div>
-                  <div style={{ fontSize: '0.72rem', color: '#94a3b8', marginTop: '2px' }}>{t.label}</div>
+                  <div style={{ fontSize: '1.4rem', fontWeight: '800', color: '#f4f7f9' }}>{t.count}</div>
+                  <div style={{ fontSize: '0.72rem', color: '#b8c7d4', marginTop: '2px' }}>{t.label}</div>
                 </div>
               );
             })}
@@ -203,14 +203,14 @@ export default function Dashboard({ onViewAnalysis }) {
       <div className="glass-card" style={{ padding: '24px' }}>
         <h3 style={{ fontSize: '1.1rem', marginBottom: '16px' }}>Recent Threat Telemetry Feed</h3>
         {recent.length === 0 ? (
-          <div style={{ textAlign: 'center', padding: '30px', color: '#64748b' }}>
+          <div style={{ textAlign: 'center', padding: '30px', color: '#8ea2b2' }}>
             No analyses recorded yet. Run a scan from any of the specialized modules.
           </div>
         ) : (
           <div style={{ overflowX: 'auto' }}>
             <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.85rem' }}>
               <thead>
-                <tr style={{ borderBottom: '1px solid var(--border-color)', color: '#64748b', textAlign: 'left' }}>
+                <tr style={{ borderBottom: '1px solid var(--border-color)', color: '#8ea2b2', textAlign: 'left' }}>
                   <th style={{ padding: '12px 8px' }}>Analysis ID</th>
                   <th style={{ padding: '12px 8px' }}>Channel</th>
                   <th style={{ padding: '12px 8px' }}>Target Reference</th>
@@ -225,17 +225,17 @@ export default function Dashboard({ onViewAnalysis }) {
                   <tr
                     key={rec.analysis_id}
                     style={{
-                      borderBottom: '1px solid rgba(148, 163, 184, 0.08)',
+                      borderBottom: '1px solid rgba(84, 106, 123, 0.08)',
                       transition: 'background 0.15s ease'
                     }}
                   >
-                    <td style={{ padding: '12px 8px', fontFamily: 'var(--font-mono)', color: '#38bdf8' }}>
+                    <td style={{ padding: '12px 8px', fontFamily: 'var(--font-mono)', color: '#51bbfe' }}>
                       {rec.analysis_id}
                     </td>
-                    <td style={{ padding: '12px 8px', textTransform: 'uppercase', fontSize: '0.75rem', fontWeight: '700', color: '#94a3b8' }}>
+                    <td style={{ padding: '12px 8px', textTransform: 'uppercase', fontSize: '0.75rem', fontWeight: '700', color: '#b8c7d4' }}>
                       {rec.analysis_type}
                     </td>
-                    <td style={{ padding: '12px 8px', maxWidth: '280px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', color: '#e2e8f0' }}>
+                    <td style={{ padding: '12px 8px', maxWidth: '280px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', color: '#eef3f7' }}>
                       {rec.input_reference}
                     </td>
                     <td style={{ padding: '12px 8px', fontWeight: '600' }}>

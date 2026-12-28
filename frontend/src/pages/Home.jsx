@@ -62,13 +62,20 @@ export default function Home({ onNavigate }) {
     }
   };
 
+  const handleNewScan = () => {
+    setResult(null);
+    setQuickInput('');
+    setError('');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
   const modules = [
     {
       id: 'url',
       title: 'Web & URL Threat Intelligence',
       desc: 'Machine learning classification across 22+ lexical and structural domain features with explainable indicator breakdown.',
       icon: Globe,
-      color: '#3b82f6',
+      color: '#51bbfe',
       badge: 'ML Random Forest'
     },
     {
@@ -76,7 +83,7 @@ export default function Home({ onNavigate }) {
       title: 'Communication Threat Intelligence',
       desc: 'NLP heuristics detecting urgency manipulation, credential theft, OTP harvesting, and embedded link risk integration.',
       icon: MessageSquare,
-      color: '#8b5cf6',
+      color: '#cab6cd',
       badge: 'NLP + Regex'
     },
     {
@@ -84,7 +91,7 @@ export default function Home({ onNavigate }) {
       title: 'Multimedia & Screenshot OCR',
       desc: 'Tesseract OCR engine with image preprocessing (CLAHE + Otsu), extracting hidden text, URLs, and QR codes.',
       icon: Image,
-      color: '#06b6d4',
+      color: '#51bbfe',
       badge: 'Tesseract OCR'
     },
     {
@@ -92,7 +99,7 @@ export default function Home({ onNavigate }) {
       title: 'Document & PDF Intelligence',
       desc: 'Digital layer extraction & scanned image rendering, providing page-by-page risk mapping for phishing links and codes.',
       icon: FileText,
-      color: '#10b981',
+      color: '#8bc4a3',
       badge: 'PyMuPDF'
     },
     {
@@ -100,7 +107,7 @@ export default function Home({ onNavigate }) {
       title: 'QR Code & Payment Intelligence',
       desc: 'OpenCV multi-QR decoding, payload classification, and UPI financial risk analysis to prevent debit authorization scams.',
       icon: QrCode,
-      color: '#f59e0b',
+      color: '#e6e49f',
       badge: 'OpenCV + UPI'
     }
   ];
@@ -115,9 +122,9 @@ export default function Home({ onNavigate }) {
           gap: '8px',
           padding: '6px 16px',
           borderRadius: '9999px',
-          background: 'rgba(59, 130, 246, 0.1)',
-          border: '1px solid rgba(59, 130, 246, 0.3)',
-          color: '#60a5fa',
+          background: 'rgba(81, 187, 254, 0.1)',
+          border: '1px solid rgba(81, 187, 254, 0.32)',
+          color: '#51bbfe',
           fontSize: '0.8rem',
           fontWeight: '700',
           marginBottom: '20px'
@@ -130,7 +137,7 @@ export default function Home({ onNavigate }) {
           fontSize: 'clamp(1.85rem, 6vw, 3.6rem)',
           fontWeight: '800',
           lineHeight: '1.15',
-          background: 'linear-gradient(135deg, #ffffff 30%, #94a3b8 100%)',
+          background: 'linear-gradient(135deg, #f4f7f9 25%, #cab6cd 68%, #e6e49f 100%)',
           WebkitBackgroundClip: 'text',
           WebkitTextFillColor: 'transparent',
           marginBottom: '20px'
@@ -138,7 +145,7 @@ export default function Home({ onNavigate }) {
           Transform Digital Content Into Actionable Threat Intelligence
         </h1>
 
-        <p style={{ fontSize: '1.1rem', color: '#94a3b8', lineHeight: '1.6', marginBottom: '32px' }}>
+        <p style={{ fontSize: '1.1rem', color: '#b8c7d4', lineHeight: '1.6', marginBottom: '32px' }}>
           Analyze suspicious URLs, SMS / chat messages, screenshots, scanned PDFs, and QR codes through 
           interconnected AI and heuristic engines with standardized 0–100 threat scoring.
         </p>
@@ -170,7 +177,7 @@ export default function Home({ onNavigate }) {
 
         {/* Preset Sample Buttons */}
         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px', marginTop: '14px', flexWrap: 'wrap' }}>
-          <span style={{ fontSize: '0.78rem', color: '#64748b' }}>Try preset examples:</span>
+          <span style={{ fontSize: '0.78rem', color: '#8ea2b2' }}>Try preset examples:</span>
           <button
             type="button"
             onClick={() => loadSample('phish_url')}
@@ -201,10 +208,10 @@ export default function Home({ onNavigate }) {
           <div style={{
             marginTop: '16px',
             padding: '12px',
-            background: 'rgba(239, 68, 68, 0.12)',
-            border: '1px solid rgba(239, 68, 68, 0.3)',
+            background: 'rgba(200, 91, 116, 0.12)',
+            border: '1px solid rgba(200, 91, 116, 0.3)',
             borderRadius: '10px',
-            color: '#fca5a5',
+            color: '#ffb3c3',
             fontSize: '0.88rem'
           }}>
             {error}
@@ -215,7 +222,7 @@ export default function Home({ onNavigate }) {
       {/* Quick Analysis Result Card */}
       {result && (
         <div style={{ marginBottom: '50px' }}>
-          <ScanResultCard result={result} onReset={() => setResult(null)} />
+          <ScanResultCard result={result} onReset={handleNewScan} />
         </div>
       )}
 
@@ -223,7 +230,7 @@ export default function Home({ onNavigate }) {
       <div style={{ marginTop: '40px' }}>
         <div style={{ textAlign: 'center', marginBottom: '32px' }}>
           <h2 style={{ fontSize: '1.8rem', marginBottom: '8px' }}>Five Specialized Intelligence Engines</h2>
-          <p style={{ color: '#94a3b8', fontSize: '0.95rem' }}>
+          <p style={{ color: '#b8c7d4', fontSize: '0.95rem' }}>
             Integrated modular pipelines communicating through normalized threat models.
           </p>
         </div>
@@ -259,8 +266,8 @@ export default function Home({ onNavigate }) {
                     <span style={{
                       fontSize: '0.72rem',
                       fontFamily: 'var(--font-mono)',
-                      background: 'rgba(30, 41, 59, 0.6)',
-                      color: '#94a3b8',
+                      background: 'rgba(28, 49, 64, 0.6)',
+                      color: '#b8c7d4',
                       padding: '3px 8px',
                       borderRadius: '6px',
                       border: '1px solid var(--border-color)'
@@ -270,7 +277,7 @@ export default function Home({ onNavigate }) {
                   </div>
 
                   <h3 style={{ fontSize: '1.15rem', marginBottom: '8px' }}>{mod.title}</h3>
-                  <p style={{ fontSize: '0.85rem', color: '#94a3b8', lineHeight: '1.5' }}>
+                  <p style={{ fontSize: '0.85rem', color: '#b8c7d4', lineHeight: '1.5' }}>
                     {mod.desc}
                   </p>
                 </div>

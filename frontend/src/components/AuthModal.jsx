@@ -64,7 +64,7 @@ export default function AuthModal({ isOpen, onClose, onAuthSuccess }) {
         padding: '32px',
         position: 'relative',
         boxShadow: '0 20px 50px rgba(0, 0, 0, 0.7)',
-        border: '1px solid rgba(99, 102, 241, 0.3)'
+        border: '1px solid rgba(202, 182, 205, 0.3)'
       }}>
         {/* Close Button */}
         <button
@@ -75,7 +75,7 @@ export default function AuthModal({ isOpen, onClose, onAuthSuccess }) {
             right: '16px',
             background: 'none',
             border: 'none',
-            color: '#64748b',
+            color: '#8ea2b2',
             cursor: 'pointer'
           }}
         >
@@ -88,19 +88,19 @@ export default function AuthModal({ isOpen, onClose, onAuthSuccess }) {
             width: '48px',
             height: '48px',
             borderRadius: '12px',
-            background: 'linear-gradient(135deg, #3b82f6 0%, #6366f1 100%)',
+            background: 'linear-gradient(135deg, #51bbfe 0%, #cab6cd 100%)',
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
             margin: '0 auto 12px auto',
-            boxShadow: '0 0 20px rgba(59, 130, 246, 0.4)'
+            boxShadow: '0 0 20px rgba(81, 187, 254, 0.35)'
           }}>
-            <ShieldCheck size={26} color="#ffffff" />
+            <ShieldCheck size={26} color="#0d1f2d" />
           </div>
           <h3 style={{ fontSize: '1.4rem' }}>
             {isLogin ? 'Sign In to DSIP' : 'Create Platform Account'}
           </h3>
-          <p style={{ fontSize: '0.82rem', color: '#94a3b8', marginTop: '4px' }}>
+          <p style={{ fontSize: '0.82rem', color: '#b8c7d4', marginTop: '4px' }}>
             Access threat history, download PDF reports & save analysis
           </p>
         </div>
@@ -114,9 +114,9 @@ export default function AuthModal({ isOpen, onClose, onAuthSuccess }) {
             width: '100%',
             marginBottom: '18px',
             fontSize: '0.82rem',
-            background: 'rgba(99, 102, 241, 0.1)',
-            borderColor: 'rgba(99, 102, 241, 0.3)',
-            color: '#a5b4fc'
+            background: 'rgba(202, 182, 205, 0.1)',
+            borderColor: 'rgba(202, 182, 205, 0.3)',
+            color: '#cab6cd'
           }}
         >
           <Sparkles size={14} />
@@ -126,10 +126,10 @@ export default function AuthModal({ isOpen, onClose, onAuthSuccess }) {
         {error && (
           <div style={{
             padding: '10px 14px',
-            background: 'rgba(239, 68, 68, 0.1)',
-            border: '1px solid rgba(239, 68, 68, 0.3)',
+            background: 'rgba(200, 91, 116, 0.1)',
+            border: '1px solid rgba(200, 91, 116, 0.3)',
             borderRadius: '8px',
-            color: '#fca5a5',
+            color: '#ffb3c3',
             fontSize: '0.82rem',
             marginBottom: '16px'
           }}>
@@ -140,7 +140,7 @@ export default function AuthModal({ isOpen, onClose, onAuthSuccess }) {
         <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '14px' }}>
           {!isLogin && (
             <div>
-              <label style={{ fontSize: '0.78rem', color: '#94a3b8', display: 'block', marginBottom: '4px' }}>Full Name</label>
+              <label style={{ fontSize: '0.78rem', color: '#b8c7d4', display: 'block', marginBottom: '4px' }}>Full Name</label>
               <div style={{ position: 'relative' }}>
                 <input
                   type="text"
@@ -151,13 +151,13 @@ export default function AuthModal({ isOpen, onClose, onAuthSuccess }) {
                   onChange={(e) => setName(e.target.value)}
                   style={{ paddingLeft: '38px' }}
                 />
-                <User size={16} style={{ position: 'absolute', left: '12px', top: '14px', color: '#64748b' }} />
+                <User size={16} style={{ position: 'absolute', left: '12px', top: '14px', color: '#8ea2b2' }} />
               </div>
             </div>
           )}
 
           <div>
-            <label style={{ fontSize: '0.78rem', color: '#94a3b8', display: 'block', marginBottom: '4px' }}>Email Address</label>
+            <label style={{ fontSize: '0.78rem', color: '#b8c7d4', display: 'block', marginBottom: '4px' }}>Email Address</label>
             <div style={{ position: 'relative' }}>
               <input
                 type="email"
@@ -168,12 +168,12 @@ export default function AuthModal({ isOpen, onClose, onAuthSuccess }) {
                 onChange={(e) => setEmail(e.target.value)}
                 style={{ paddingLeft: '38px' }}
               />
-              <Mail size={16} style={{ position: 'absolute', left: '12px', top: '14px', color: '#64748b' }} />
+              <Mail size={16} style={{ position: 'absolute', left: '12px', top: '14px', color: '#8ea2b2' }} />
             </div>
           </div>
 
           <div>
-            <label style={{ fontSize: '0.78rem', color: '#94a3b8', display: 'block', marginBottom: '4px' }}>Password</label>
+            <label style={{ fontSize: '0.78rem', color: '#b8c7d4', display: 'block', marginBottom: '4px' }}>Password</label>
             <div style={{ position: 'relative' }}>
               <input
                 type="password"
@@ -184,7 +184,7 @@ export default function AuthModal({ isOpen, onClose, onAuthSuccess }) {
                 onChange={(e) => setPassword(e.target.value)}
                 style={{ paddingLeft: '38px' }}
               />
-              <Lock size={16} style={{ position: 'absolute', left: '12px', top: '14px', color: '#64748b' }} />
+              <Lock size={16} style={{ position: 'absolute', left: '12px', top: '14px', color: '#8ea2b2' }} />
             </div>
           </div>
 
@@ -198,11 +198,11 @@ export default function AuthModal({ isOpen, onClose, onAuthSuccess }) {
           </button>
         </form>
 
-        <div style={{ textAlign: 'center', marginTop: '18px', fontSize: '0.82rem', color: '#64748b' }}>
+        <div style={{ textAlign: 'center', marginTop: '18px', fontSize: '0.82rem', color: '#8ea2b2' }}>
           {isLogin ? "Don't have an account? " : "Already registered? "}
           <span
             onClick={() => { setIsLogin(!isLogin); setError(''); }}
-            style={{ color: '#38bdf8', cursor: 'pointer', fontWeight: '600' }}
+            style={{ color: '#51bbfe', cursor: 'pointer', fontWeight: '600' }}
           >
             {isLogin ? 'Sign up' : 'Log in'}
           </span>

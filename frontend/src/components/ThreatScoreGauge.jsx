@@ -7,21 +7,21 @@ export default function ThreatScoreGauge({ score = 0, riskLevel = 'LOW', confide
   const circumference = 2 * Math.PI * radius;
   const strokeDashoffset = circumference - (score / 100) * circumference;
 
-  let color = '#10b981';
-  let bgGlow = 'rgba(16, 185, 129, 0.2)';
+  let color = '#8bc4a3';
+  let bgGlow = 'rgba(75, 104, 88, 0.2)';
   let Icon = ShieldCheck;
 
   if (riskLevel === 'MEDIUM') {
-    color = '#f59e0b';
-    bgGlow = 'rgba(245, 158, 11, 0.2)';
+    color = '#e6e49f';
+    bgGlow = 'rgba(230, 228, 159, 0.2)';
     Icon = AlertTriangle;
   } else if (riskLevel === 'HIGH') {
-    color = '#f97316';
-    bgGlow = 'rgba(249, 115, 22, 0.2)';
+    color = '#e09f7d';
+    bgGlow = 'rgba(224, 159, 125, 0.2)';
     Icon = AlertTriangle;
   } else if (riskLevel === 'CRITICAL') {
-    color = '#ef4444';
-    bgGlow = 'rgba(239, 68, 68, 0.3)';
+    color = '#c85b74';
+    bgGlow = 'rgba(200, 91, 116, 0.3)';
     Icon = ShieldAlert;
   }
 
@@ -34,7 +34,7 @@ export default function ThreatScoreGauge({ score = 0, riskLevel = 'LOW', confide
             cx="80"
             cy="80"
             r={radius}
-            stroke="#1e293b"
+            stroke="#243b4a"
             strokeWidth={strokeWidth}
             fill="transparent"
           />
@@ -68,7 +68,7 @@ export default function ThreatScoreGauge({ score = 0, riskLevel = 'LOW', confide
           <span style={{ fontSize: '2.2rem', fontWeight: '800', lineHeight: 1, color: '#ffffff' }}>
             {score}
           </span>
-          <span style={{ fontSize: '0.75rem', fontWeight: '600', color: '#94a3b8', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
+          <span style={{ fontSize: '0.75rem', fontWeight: '600', color: '#b8c7d4', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
             / 100 Score
           </span>
         </div>
@@ -79,7 +79,7 @@ export default function ThreatScoreGauge({ score = 0, riskLevel = 'LOW', confide
           <Icon size={14} />
           {riskLevel} RISK
         </div>
-        <span style={{ fontSize: '0.75rem', color: '#64748b' }}>
+        <span style={{ fontSize: '0.75rem', color: '#8ea2b2' }}>
           • {confidence}% Confidence
         </span>
       </div>

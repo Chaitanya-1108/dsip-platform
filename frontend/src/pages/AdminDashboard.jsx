@@ -100,41 +100,41 @@ export default function AdminDashboard({ user, onOpenAuth }) {
         <div className="card" style={{
           padding: '40px 32px',
           textAlign: 'center',
-          background: 'rgba(15, 23, 42, 0.95)',
-          border: '1px solid rgba(234, 179, 8, 0.3)',
-          boxShadow: '0 20px 40px rgba(0, 0, 0, 0.6), 0 0 30px rgba(234, 179, 8, 0.1)'
+          background: 'rgba(13, 31, 45, 0.95)',
+          border: '1px solid rgba(230, 228, 159, 0.3)',
+          boxShadow: '0 20px 40px rgba(0, 0, 0, 0.6), 0 0 30px rgba(230, 228, 159, 0.1)'
         }}>
           <div style={{
             width: '64px',
             height: '64px',
             borderRadius: '16px',
-            background: 'linear-gradient(135deg, rgba(234, 179, 8, 0.2) 0%, rgba(245, 158, 11, 0.05) 100%)',
-            border: '1px solid rgba(234, 179, 8, 0.4)',
+            background: 'linear-gradient(135deg, rgba(230, 228, 159, 0.2) 0%, rgba(230, 228, 159, 0.05) 100%)',
+            border: '1px solid rgba(230, 228, 159, 0.4)',
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
             margin: '0 auto 20px',
-            color: '#eab308'
+            color: '#e6e49f'
           }}>
             <Lock size={32} />
           </div>
 
-          <div style={{ display: 'inline-block', padding: '4px 12px', borderRadius: '9999px', background: 'rgba(234, 179, 8, 0.15)', color: '#facc15', fontSize: '0.75rem', fontWeight: '800', letterSpacing: '0.05em', marginBottom: '12px' }}>
+          <div style={{ display: 'inline-block', padding: '4px 12px', borderRadius: '9999px', background: 'rgba(230, 228, 159, 0.15)', color: '#e6e49f', fontSize: '0.75rem', fontWeight: '800', letterSpacing: '0.05em', marginBottom: '12px' }}>
             RESTRICTED ACCESS • SYSTEM OWNER ONLY
           </div>
 
-          <h2 style={{ fontSize: '1.6rem', fontWeight: '800', marginBottom: '10px', color: '#f8fafc' }}>
+          <h2 style={{ fontSize: '1.6rem', fontWeight: '800', marginBottom: '10px', color: '#f4f7f9' }}>
             Owner Telemetry & Model Parameters
           </h2>
-          <p style={{ color: '#94a3b8', fontSize: '0.88rem', lineHeight: '1.6', marginBottom: '28px' }}>
+          <p style={{ color: '#b8c7d4', fontSize: '0.88rem', lineHeight: '1.6', marginBottom: '28px' }}>
             This dashboard displays sensitive internal machine learning metrics, classifier accuracy, confusion matrix parameters, feature importances, and subsystem telemetry.
           </p>
 
           {errorMsg && (
             <div style={{
-              background: 'rgba(239, 68, 68, 0.15)',
-              border: '1px solid rgba(239, 68, 68, 0.3)',
-              color: '#f87171',
+              background: 'rgba(200, 91, 116, 0.15)',
+              border: '1px solid rgba(200, 91, 116, 0.3)',
+              color: '#ff9eb2',
               padding: '12px',
               borderRadius: '8px',
               fontSize: '0.84rem',
@@ -146,7 +146,7 @@ export default function AdminDashboard({ user, onOpenAuth }) {
 
           <form onSubmit={handleUnlockWithKey} style={{ display: 'flex', flexDirection: 'column', gap: '14px', marginBottom: '20px' }}>
             <div style={{ position: 'relative' }}>
-              <Key size={18} color="#64748b" style={{ position: 'absolute', left: '14px', top: '50%', transform: 'translateY(-50%)' }} />
+              <Key size={18} color="#8ea2b2" style={{ position: 'absolute', left: '14px', top: '50%', transform: 'translateY(-50%)' }} />
               <input
                 type="password"
                 placeholder="Enter Master Owner Key..."
@@ -159,7 +159,7 @@ export default function AdminDashboard({ user, onOpenAuth }) {
             <button
               type="submit"
               className="btn btn-primary"
-              style={{ padding: '12px', background: 'linear-gradient(135deg, #eab308 0%, #ca8a04 100%)', color: '#0f172a', fontWeight: '800', border: 'none' }}
+              style={{ padding: '12px', background: 'linear-gradient(135deg, #e6e49f 0%, #c9c576 100%)', color: '#0d1f2d', fontWeight: '800', border: 'none' }}
               disabled={loading}
             >
               {loading ? 'Validating...' : 'Unlock Owner Dashboard'}
@@ -191,8 +191,8 @@ export default function AdminDashboard({ user, onOpenAuth }) {
         <div>
           <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '8px' }}>
             <span style={{
-              background: 'rgba(234, 179, 8, 0.15)',
-              color: '#facc15',
+              background: 'rgba(230, 228, 159, 0.15)',
+              color: '#e6e49f',
               padding: '4px 10px',
               borderRadius: '6px',
               fontSize: '0.72rem',
@@ -206,7 +206,7 @@ export default function AdminDashboard({ user, onOpenAuth }) {
             </span>
             <span style={{
               background: 'rgba(34, 197, 94, 0.15)',
-              color: '#4ade80',
+              color: '#9be0b8',
               padding: '4px 10px',
               borderRadius: '6px',
               fontSize: '0.72rem',
@@ -215,10 +215,10 @@ export default function AdminDashboard({ user, onOpenAuth }) {
               LIVE TELEMETRY
             </span>
           </div>
-          <h1 style={{ fontSize: '2.1rem', fontWeight: '900', letterSpacing: '-0.03em', color: '#f8fafc', margin: 0 }}>
+          <h1 style={{ fontSize: '2.1rem', fontWeight: '900', letterSpacing: '-0.03em', color: '#f4f7f9', margin: 0 }}>
             Model Intelligence & Parameter Telemetry
           </h1>
-          <p style={{ color: '#94a3b8', fontSize: '0.92rem', marginTop: '6px' }}>
+          <p style={{ color: '#b8c7d4', fontSize: '0.92rem', marginTop: '6px' }}>
             Deep architectural statistics, ML evaluation accuracy, confusion matrix, feature weights, and operational heuristics.
           </p>
         </div>
@@ -240,7 +240,7 @@ export default function AdminDashboard({ user, onOpenAuth }) {
               setMetrics(null);
             }}
             className="btn btn-secondary"
-            style={{ padding: '10px 14px', fontSize: '0.85rem', color: '#f87171' }}
+            style={{ padding: '10px 14px', fontSize: '0.85rem', color: '#ff9eb2' }}
             title="Lock Dashboard"
           >
             <Lock size={15} />
@@ -260,9 +260,9 @@ export default function AdminDashboard({ user, onOpenAuth }) {
         <button
           onClick={() => setAdminTab('telemetry')}
           style={{
-            background: adminTab === 'telemetry' ? 'rgba(56, 189, 248, 0.15)' : 'rgba(30, 41, 59, 0.4)',
-            border: adminTab === 'telemetry' ? '1px solid rgba(56, 189, 248, 0.4)' : '1px solid transparent',
-            color: adminTab === 'telemetry' ? '#38bdf8' : '#94a3b8',
+            background: adminTab === 'telemetry' ? 'rgba(81, 187, 254, 0.15)' : 'rgba(28, 49, 64, 0.4)',
+            border: adminTab === 'telemetry' ? '1px solid rgba(81, 187, 254, 0.4)' : '1px solid transparent',
+            color: adminTab === 'telemetry' ? '#51bbfe' : '#b8c7d4',
             padding: '10px 20px',
             borderRadius: '8px',
             fontSize: '0.85rem',
@@ -281,9 +281,9 @@ export default function AdminDashboard({ user, onOpenAuth }) {
         <button
           onClick={() => setAdminTab('research')}
           style={{
-            background: adminTab === 'research' ? 'rgba(234, 179, 8, 0.15)' : 'rgba(30, 41, 59, 0.4)',
-            border: adminTab === 'research' ? '1px solid rgba(234, 179, 8, 0.4)' : '1px solid transparent',
-            color: adminTab === 'research' ? '#facc15' : '#94a3b8',
+            background: adminTab === 'research' ? 'rgba(230, 228, 159, 0.15)' : 'rgba(28, 49, 64, 0.4)',
+            border: adminTab === 'research' ? '1px solid rgba(230, 228, 159, 0.4)' : '1px solid transparent',
+            color: adminTab === 'research' ? '#e6e49f' : '#b8c7d4',
             padding: '10px 20px',
             borderRadius: '8px',
             fontSize: '0.85rem',
@@ -295,9 +295,9 @@ export default function AdminDashboard({ user, onOpenAuth }) {
             transition: 'all 0.2s ease'
           }}
         >
-          <BookOpen size={16} color="#facc15" />
+          <BookOpen size={16} color="#e6e49f" />
           Project Research Paper Details & Specifications
-          <span style={{ fontSize: '0.65rem', background: 'rgba(234, 179, 8, 0.25)', color: '#fef08a', padding: '2px 6px', borderRadius: '4px' }}>
+          <span style={{ fontSize: '0.65rem', background: 'rgba(230, 228, 159, 0.25)', color: '#fef08a', padding: '2px 6px', borderRadius: '4px' }}>
             IEEE / ACM READY
           </span>
         </button>
@@ -317,81 +317,81 @@ export default function AdminDashboard({ user, onOpenAuth }) {
         {/* Model Accuracy Card */}
         <div className="card" style={{
           padding: '24px',
-          background: 'linear-gradient(135deg, rgba(37, 99, 235, 0.1) 0%, rgba(15, 23, 42, 0.8) 100%)',
-          border: '1px solid rgba(59, 130, 246, 0.3)',
+          background: 'linear-gradient(135deg, rgba(81, 187, 254, 0.1) 0%, rgba(13, 31, 45, 0.8) 100%)',
+          border: '1px solid rgba(81, 187, 254, 0.3)',
           position: 'relative',
           overflow: 'hidden'
         }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px' }}>
-            <span style={{ fontSize: '0.8rem', fontWeight: '700', color: '#38bdf8', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
+            <span style={{ fontSize: '0.8rem', fontWeight: '700', color: '#51bbfe', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
               Model Accuracy
             </span>
-            <CheckCircle size={20} color="#38bdf8" />
+            <CheckCircle size={20} color="#51bbfe" />
           </div>
-          <div style={{ fontSize: '2.5rem', fontWeight: '900', color: '#f8fafc', lineHeight: 1 }}>
+          <div style={{ fontSize: '2.5rem', fontWeight: '900', color: '#f4f7f9', lineHeight: 1 }}>
             {perf.accuracy_pct !== undefined ? `${perf.accuracy_pct}%` : '100.0%'}
           </div>
-          <div style={{ marginTop: '12px', fontSize: '0.78rem', color: '#94a3b8', display: 'flex', alignItems: 'center', gap: '6px' }}>
-            <span style={{ color: '#4ade80', fontWeight: '700' }}>✓ 0.00% Error</span> on 480 Stratified Test Samples
+          <div style={{ marginTop: '12px', fontSize: '0.78rem', color: '#b8c7d4', display: 'flex', alignItems: 'center', gap: '6px' }}>
+            <span style={{ color: '#9be0b8', fontWeight: '700' }}>✓ 0.00% Error</span> on 480 Stratified Test Samples
           </div>
         </div>
 
         {/* Precision Card */}
         <div className="card" style={{
           padding: '24px',
-          background: 'linear-gradient(135deg, rgba(16, 185, 129, 0.1) 0%, rgba(15, 23, 42, 0.8) 100%)',
-          border: '1px solid rgba(16, 185, 129, 0.3)'
+          background: 'linear-gradient(135deg, rgba(75, 104, 88, 0.1) 0%, rgba(13, 31, 45, 0.8) 100%)',
+          border: '1px solid rgba(75, 104, 88, 0.3)'
         }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px' }}>
-            <span style={{ fontSize: '0.8rem', fontWeight: '700', color: '#34d399', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
+            <span style={{ fontSize: '0.8rem', fontWeight: '700', color: '#9be0b8', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
               Precision Score
             </span>
-            <Crosshair size={20} color="#34d399" />
+            <Crosshair size={20} color="#9be0b8" />
           </div>
-          <div style={{ fontSize: '2.5rem', fontWeight: '900', color: '#f8fafc', lineHeight: 1 }}>
+          <div style={{ fontSize: '2.5rem', fontWeight: '900', color: '#f4f7f9', lineHeight: 1 }}>
             {perf.precision_pct !== undefined ? `${perf.precision_pct}%` : '100.0%'}
           </div>
-          <div style={{ marginTop: '12px', fontSize: '0.78rem', color: '#94a3b8' }}>
-            False Alarm Rate: <span style={{ color: '#4ade80', fontWeight: '700' }}>{perf.false_alarm_rate || 0.0}%</span>
+          <div style={{ marginTop: '12px', fontSize: '0.78rem', color: '#b8c7d4' }}>
+            False Alarm Rate: <span style={{ color: '#9be0b8', fontWeight: '700' }}>{perf.false_alarm_rate || 0.0}%</span>
           </div>
         </div>
 
         {/* Recall Card */}
         <div className="card" style={{
           padding: '24px',
-          background: 'linear-gradient(135deg, rgba(245, 158, 11, 0.1) 0%, rgba(15, 23, 42, 0.8) 100%)',
-          border: '1px solid rgba(245, 158, 11, 0.3)'
+          background: 'linear-gradient(135deg, rgba(230, 228, 159, 0.1) 0%, rgba(13, 31, 45, 0.8) 100%)',
+          border: '1px solid rgba(230, 228, 159, 0.3)'
         }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px' }}>
-            <span style={{ fontSize: '0.8rem', fontWeight: '700', color: '#fbbf24', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
+            <span style={{ fontSize: '0.8rem', fontWeight: '700', color: '#e6e49f', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
               Recall Sensitivity
             </span>
-            <ShieldAlert size={20} color="#fbbf24" />
+            <ShieldAlert size={20} color="#e6e49f" />
           </div>
-          <div style={{ fontSize: '2.5rem', fontWeight: '900', color: '#f8fafc', lineHeight: 1 }}>
+          <div style={{ fontSize: '2.5rem', fontWeight: '900', color: '#f4f7f9', lineHeight: 1 }}>
             {perf.recall_pct !== undefined ? `${perf.recall_pct}%` : '100.0%'}
           </div>
-          <div style={{ marginTop: '12px', fontSize: '0.78rem', color: '#94a3b8' }}>
-            True Positive Catch Rate: <span style={{ color: '#fbbf24', fontWeight: '700' }}>{perf.true_positive_rate || 100.0}%</span>
+          <div style={{ marginTop: '12px', fontSize: '0.78rem', color: '#b8c7d4' }}>
+            True Positive Catch Rate: <span style={{ color: '#e6e49f', fontWeight: '700' }}>{perf.true_positive_rate || 100.0}%</span>
           </div>
         </div>
 
         {/* F1-Score Card */}
         <div className="card" style={{
           padding: '24px',
-          background: 'linear-gradient(135deg, rgba(168, 85, 247, 0.1) 0%, rgba(15, 23, 42, 0.8) 100%)',
+          background: 'linear-gradient(135deg, rgba(168, 85, 247, 0.1) 0%, rgba(13, 31, 45, 0.8) 100%)',
           border: '1px solid rgba(168, 85, 247, 0.3)'
         }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px' }}>
-            <span style={{ fontSize: '0.8rem', fontWeight: '700', color: '#c084fc', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
+            <span style={{ fontSize: '0.8rem', fontWeight: '700', color: '#cab6cd', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
               F1 Harmonic Score
             </span>
-            <Activity size={20} color="#c084fc" />
+            <Activity size={20} color="#cab6cd" />
           </div>
-          <div style={{ fontSize: '2.5rem', fontWeight: '900', color: '#f8fafc', lineHeight: 1 }}>
+          <div style={{ fontSize: '2.5rem', fontWeight: '900', color: '#f4f7f9', lineHeight: 1 }}>
             {perf.raw_scores?.f1_score !== undefined ? perf.raw_scores.f1_score.toFixed(4) : '1.0000'}
           </div>
-          <div style={{ marginTop: '12px', fontSize: '0.78rem', color: '#94a3b8' }}>
+          <div style={{ marginTop: '12px', fontSize: '0.78rem', color: '#b8c7d4' }}>
             Harmonic Balance of Precision & Recall
           </div>
         </div>
@@ -408,14 +408,14 @@ export default function AdminDashboard({ user, onOpenAuth }) {
         <div className="card" style={{ padding: '28px' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '20px' }}>
             <div>
-              <h3 style={{ fontSize: '1.15rem', fontWeight: '800', margin: 0, color: '#f8fafc' }}>
+              <h3 style={{ fontSize: '1.15rem', fontWeight: '800', margin: 0, color: '#f4f7f9' }}>
                 Confusion Matrix Evaluation
               </h3>
-              <div style={{ fontSize: '0.78rem', color: '#64748b', marginTop: '4px' }}>
+              <div style={{ fontSize: '0.78rem', color: '#8ea2b2', marginTop: '4px' }}>
                 2x2 Test Partition Matrix (Total Test Samples: {cm.total_test_samples || 480})
               </div>
             </div>
-            <span style={{ fontSize: '0.72rem', background: 'rgba(56, 189, 248, 0.15)', color: '#38bdf8', padding: '4px 8px', borderRadius: '4px', fontWeight: '700' }}>
+            <span style={{ fontSize: '0.72rem', background: 'rgba(81, 187, 254, 0.15)', color: '#51bbfe', padding: '4px 8px', borderRadius: '4px', fontWeight: '700' }}>
               STRATIFIED
             </span>
           </div>
@@ -428,76 +428,76 @@ export default function AdminDashboard({ user, onOpenAuth }) {
           }}>
             {/* True Negative */}
             <div style={{
-              background: 'rgba(16, 185, 129, 0.1)',
-              border: '1px solid rgba(16, 185, 129, 0.3)',
+              background: 'rgba(75, 104, 88, 0.1)',
+              border: '1px solid rgba(75, 104, 88, 0.3)',
               borderRadius: '12px',
               padding: '20px',
               textAlign: 'center'
             }}>
-              <div style={{ fontSize: '0.75rem', fontWeight: '700', color: '#34d399', textTransform: 'uppercase', marginBottom: '6px' }}>
+              <div style={{ fontSize: '0.75rem', fontWeight: '700', color: '#9be0b8', textTransform: 'uppercase', marginBottom: '6px' }}>
                 True Negative (TN)
               </div>
-              <div style={{ fontSize: '2rem', fontWeight: '900', color: '#34d399' }}>
+              <div style={{ fontSize: '2rem', fontWeight: '900', color: '#9be0b8' }}>
                 {cm.true_negative !== undefined ? cm.true_negative : 240}
               </div>
-              <div style={{ fontSize: '0.75rem', color: '#94a3b8', marginTop: '6px' }}>
+              <div style={{ fontSize: '0.75rem', color: '#b8c7d4', marginTop: '6px' }}>
                 Benign URLs Correctly Classified as Safe
               </div>
             </div>
 
             {/* False Positive */}
             <div style={{
-              background: 'rgba(239, 68, 68, 0.08)',
-              border: '1px solid rgba(239, 68, 68, 0.25)',
+              background: 'rgba(200, 91, 116, 0.08)',
+              border: '1px solid rgba(200, 91, 116, 0.25)',
               borderRadius: '12px',
               padding: '20px',
               textAlign: 'center'
             }}>
-              <div style={{ fontSize: '0.75rem', fontWeight: '700', color: '#f87171', textTransform: 'uppercase', marginBottom: '6px' }}>
+              <div style={{ fontSize: '0.75rem', fontWeight: '700', color: '#ff9eb2', textTransform: 'uppercase', marginBottom: '6px' }}>
                 False Positive (FP)
               </div>
-              <div style={{ fontSize: '2rem', fontWeight: '900', color: '#f87171' }}>
+              <div style={{ fontSize: '2rem', fontWeight: '900', color: '#ff9eb2' }}>
                 {cm.false_positive !== undefined ? cm.false_positive : 0}
               </div>
-              <div style={{ fontSize: '0.75rem', color: '#94a3b8', marginTop: '6px' }}>
+              <div style={{ fontSize: '0.75rem', color: '#b8c7d4', marginTop: '6px' }}>
                 Benign URLs Incorrectly Flagged (False Alarms)
               </div>
             </div>
 
             {/* False Negative */}
             <div style={{
-              background: 'rgba(239, 68, 68, 0.08)',
-              border: '1px solid rgba(239, 68, 68, 0.25)',
+              background: 'rgba(200, 91, 116, 0.08)',
+              border: '1px solid rgba(200, 91, 116, 0.25)',
               borderRadius: '12px',
               padding: '20px',
               textAlign: 'center'
             }}>
-              <div style={{ fontSize: '0.75rem', fontWeight: '700', color: '#f87171', textTransform: 'uppercase', marginBottom: '6px' }}>
+              <div style={{ fontSize: '0.75rem', fontWeight: '700', color: '#ff9eb2', textTransform: 'uppercase', marginBottom: '6px' }}>
                 False Negative (FN)
               </div>
-              <div style={{ fontSize: '2rem', fontWeight: '900', color: '#f87171' }}>
+              <div style={{ fontSize: '2rem', fontWeight: '900', color: '#ff9eb2' }}>
                 {cm.false_negative !== undefined ? cm.false_negative : 0}
               </div>
-              <div style={{ fontSize: '0.75rem', color: '#94a3b8', marginTop: '6px' }}>
+              <div style={{ fontSize: '0.75rem', color: '#b8c7d4', marginTop: '6px' }}>
                 Threats Missed (Dangerous Slippages)
               </div>
             </div>
 
             {/* True Positive */}
             <div style={{
-              background: 'rgba(37, 99, 235, 0.1)',
-              border: '1px solid rgba(37, 99, 235, 0.3)',
+              background: 'rgba(81, 187, 254, 0.1)',
+              border: '1px solid rgba(81, 187, 254, 0.3)',
               borderRadius: '12px',
               padding: '20px',
               textAlign: 'center'
             }}>
-              <div style={{ fontSize: '0.75rem', fontWeight: '700', color: '#38bdf8', textTransform: 'uppercase', marginBottom: '6px' }}>
+              <div style={{ fontSize: '0.75rem', fontWeight: '700', color: '#51bbfe', textTransform: 'uppercase', marginBottom: '6px' }}>
                 True Positive (TP)
               </div>
-              <div style={{ fontSize: '2rem', fontWeight: '900', color: '#38bdf8' }}>
+              <div style={{ fontSize: '2rem', fontWeight: '900', color: '#51bbfe' }}>
                 {cm.true_positive !== undefined ? cm.true_positive : 240}
               </div>
-              <div style={{ fontSize: '0.75rem', color: '#94a3b8', marginTop: '6px' }}>
+              <div style={{ fontSize: '0.75rem', color: '#b8c7d4', marginTop: '6px' }}>
                 Phishing & Threats Correctly Neutralized
               </div>
             </div>
@@ -508,62 +508,62 @@ export default function AdminDashboard({ user, onOpenAuth }) {
         <div className="card" style={{ padding: '28px' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '16px' }}>
             <div>
-              <h3 style={{ fontSize: '1.15rem', fontWeight: '800', margin: 0, color: '#f8fafc' }}>
+              <h3 style={{ fontSize: '1.15rem', fontWeight: '800', margin: 0, color: '#f4f7f9' }}>
                 Classifier Hyperparameters
               </h3>
-              <div style={{ fontSize: '0.78rem', color: '#64748b', marginTop: '4px' }}>
+              <div style={{ fontSize: '0.78rem', color: '#8ea2b2', marginTop: '4px' }}>
                 Trained Random Forest Architecture Specs
               </div>
             </div>
-            <Sliders size={20} color="#38bdf8" />
+            <Sliders size={20} color="#51bbfe" />
           </div>
 
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 140px), 1fr))', gap: '12px' }}>
-            <div style={{ background: 'rgba(30, 41, 59, 0.5)', padding: '12px 14px', borderRadius: '8px' }}>
-              <div style={{ fontSize: '0.72rem', color: '#94a3b8' }}>Ensemble Algorithm</div>
-              <div style={{ fontSize: '0.86rem', fontWeight: '700', color: '#e2e8f0', marginTop: '2px' }}>
+            <div style={{ background: 'rgba(28, 49, 64, 0.5)', padding: '12px 14px', borderRadius: '8px' }}>
+              <div style={{ fontSize: '0.72rem', color: '#b8c7d4' }}>Ensemble Algorithm</div>
+              <div style={{ fontSize: '0.86rem', fontWeight: '700', color: '#eef3f7', marginTop: '2px' }}>
                 {hyper.algorithm || 'Random Forest Classifier'}
               </div>
             </div>
 
-            <div style={{ background: 'rgba(30, 41, 59, 0.5)', padding: '12px 14px', borderRadius: '8px' }}>
-              <div style={{ fontSize: '0.72rem', color: '#94a3b8' }}>Estimator Trees</div>
-              <div style={{ fontSize: '0.86rem', fontWeight: '700', color: '#38bdf8', marginTop: '2px' }}>
+            <div style={{ background: 'rgba(28, 49, 64, 0.5)', padding: '12px 14px', borderRadius: '8px' }}>
+              <div style={{ fontSize: '0.72rem', color: '#b8c7d4' }}>Estimator Trees</div>
+              <div style={{ fontSize: '0.86rem', fontWeight: '700', color: '#51bbfe', marginTop: '2px' }}>
                 {hyper.n_estimators || 100} Decision Trees
               </div>
             </div>
 
-            <div style={{ background: 'rgba(30, 41, 59, 0.5)', padding: '12px 14px', borderRadius: '8px' }}>
-              <div style={{ fontSize: '0.72rem', color: '#94a3b8' }}>Tree Max Depth</div>
-              <div style={{ fontSize: '0.86rem', fontWeight: '700', color: '#e2e8f0', marginTop: '2px' }}>
+            <div style={{ background: 'rgba(28, 49, 64, 0.5)', padding: '12px 14px', borderRadius: '8px' }}>
+              <div style={{ fontSize: '0.72rem', color: '#b8c7d4' }}>Tree Max Depth</div>
+              <div style={{ fontSize: '0.86rem', fontWeight: '700', color: '#eef3f7', marginTop: '2px' }}>
                 {hyper.max_depth || 12} Levels
               </div>
             </div>
 
-            <div style={{ background: 'rgba(30, 41, 59, 0.5)', padding: '12px 14px', borderRadius: '8px' }}>
-              <div style={{ fontSize: '0.72rem', color: '#94a3b8' }}>Feature Dimensions</div>
-              <div style={{ fontSize: '0.86rem', fontWeight: '700', color: '#34d399', marginTop: '2px' }}>
+            <div style={{ background: 'rgba(28, 49, 64, 0.5)', padding: '12px 14px', borderRadius: '8px' }}>
+              <div style={{ fontSize: '0.72rem', color: '#b8c7d4' }}>Feature Dimensions</div>
+              <div style={{ fontSize: '0.86rem', fontWeight: '700', color: '#9be0b8', marginTop: '2px' }}>
                 {hyper.feature_count || 22} Extracted Features
               </div>
             </div>
 
-            <div style={{ background: 'rgba(30, 41, 59, 0.5)', padding: '12px 14px', borderRadius: '8px' }}>
-              <div style={{ fontSize: '0.72rem', color: '#94a3b8' }}>Normalization Scaler</div>
-              <div style={{ fontSize: '0.86rem', fontWeight: '700', color: '#e2e8f0', marginTop: '2px' }}>
+            <div style={{ background: 'rgba(28, 49, 64, 0.5)', padding: '12px 14px', borderRadius: '8px' }}>
+              <div style={{ fontSize: '0.72rem', color: '#b8c7d4' }}>Normalization Scaler</div>
+              <div style={{ fontSize: '0.86rem', fontWeight: '700', color: '#eef3f7', marginTop: '2px' }}>
                 {hyper.scaler || 'StandardScaler'}
               </div>
             </div>
 
-            <div style={{ background: 'rgba(30, 41, 59, 0.5)', padding: '12px 14px', borderRadius: '8px' }}>
-              <div style={{ fontSize: '0.72rem', color: '#94a3b8' }}>Training Dataset Size</div>
-              <div style={{ fontSize: '0.86rem', fontWeight: '700', color: '#fbbf24', marginTop: '2px' }}>
+            <div style={{ background: 'rgba(28, 49, 64, 0.5)', padding: '12px 14px', borderRadius: '8px' }}>
+              <div style={{ fontSize: '0.72rem', color: '#b8c7d4' }}>Training Dataset Size</div>
+              <div style={{ fontSize: '0.86rem', fontWeight: '700', color: '#e6e49f', marginTop: '2px' }}>
                 {hyper.dataset_total_samples || 1920} Samples (75/25 Split)
               </div>
             </div>
           </div>
 
-          <div style={{ marginTop: '16px', background: 'rgba(30, 41, 59, 0.3)', padding: '12px', borderRadius: '8px', border: '1px solid rgba(255, 255, 255, 0.05)', fontSize: '0.75rem', color: '#94a3b8' }}>
-            <span style={{ color: '#38bdf8', fontWeight: '700' }}>Artifact Storage:</span> <code>intelligence/web_communication/models/url_classifier/url_model.joblib</code>
+          <div style={{ marginTop: '16px', background: 'rgba(28, 49, 64, 0.3)', padding: '12px', borderRadius: '8px', border: '1px solid rgba(255, 255, 255, 0.05)', fontSize: '0.75rem', color: '#b8c7d4' }}>
+            <span style={{ color: '#51bbfe', fontWeight: '700' }}>Artifact Storage:</span> <code>intelligence/web_communication/models/url_classifier/url_model.joblib</code>
           </div>
         </div>
       </div>
@@ -572,14 +572,14 @@ export default function AdminDashboard({ user, onOpenAuth }) {
       <div className="card" style={{ padding: '28px', marginBottom: '32px' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '20px' }}>
           <div>
-            <h3 style={{ fontSize: '1.15rem', fontWeight: '800', margin: 0, color: '#f8fafc' }}>
+            <h3 style={{ fontSize: '1.15rem', fontWeight: '800', margin: 0, color: '#f4f7f9' }}>
               Top Feature Importances (Gini Weight Influence)
             </h3>
-            <div style={{ fontSize: '0.78rem', color: '#64748b', marginTop: '4px' }}>
+            <div style={{ fontSize: '0.78rem', color: '#8ea2b2', marginTop: '4px' }}>
               Quantified impact of each extracted lexical, host, and entropy feature on threat classification
             </div>
           </div>
-          <BarChart3 size={20} color="#38bdf8" />
+          <BarChart3 size={20} color="#51bbfe" />
         </div>
 
         <div style={{ display: 'flex', flexDirection: 'column', gap: '14px' }}>
@@ -588,20 +588,20 @@ export default function AdminDashboard({ user, onOpenAuth }) {
             return (
               <div key={featName} style={{ display: 'flex', flexDirection: 'column', gap: '6px' }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.82rem' }}>
-                  <span style={{ fontWeight: '600', color: '#e2e8f0', display: 'flex', alignItems: 'center', gap: '8px' }}>
-                    <span style={{ color: '#64748b', fontSize: '0.75rem', width: '20px' }}>#{idx + 1}</span>
+                  <span style={{ fontWeight: '600', color: '#eef3f7', display: 'flex', alignItems: 'center', gap: '8px' }}>
+                    <span style={{ color: '#8ea2b2', fontSize: '0.75rem', width: '20px' }}>#{idx + 1}</span>
                     <code>{featName}</code>
                   </span>
-                  <span style={{ fontWeight: '700', color: '#38bdf8' }}>{pct}%</span>
+                  <span style={{ fontWeight: '700', color: '#51bbfe' }}>{pct}%</span>
                 </div>
-                <div style={{ width: '100%', height: '8px', background: 'rgba(30, 41, 59, 0.8)', borderRadius: '4px', overflow: 'hidden' }}>
+                <div style={{ width: '100%', height: '8px', background: 'rgba(28, 49, 64, 0.8)', borderRadius: '4px', overflow: 'hidden' }}>
                   <div
                     style={{
                       height: '100%',
                       width: `${Math.min(100, pct * 4)}%`,
                       background: idx < 3
-                        ? 'linear-gradient(90deg, #2563eb 0%, #06b6d4 100%)'
-                        : 'linear-gradient(90deg, #0ea5e9 0%, #38bdf8 100%)',
+                        ? 'linear-gradient(90deg, #379be0 0%, #51bbfe 100%)'
+                        : 'linear-gradient(90deg, #0ea5e9 0%, #51bbfe 100%)',
                       borderRadius: '4px',
                       transition: 'width 0.5s ease-out'
                     }}
@@ -614,7 +614,7 @@ export default function AdminDashboard({ user, onOpenAuth }) {
       </div>
 
       {/* 4 SUBSYSTEMS PARAMETERS BREAKDOWN */}
-      <h3 style={{ fontSize: '1.25rem', fontWeight: '800', marginBottom: '16px', color: '#f8fafc' }}>
+      <h3 style={{ fontSize: '1.25rem', fontWeight: '800', marginBottom: '16px', color: '#f4f7f9' }}>
         Intelligence Subsystem Parameters & Latency
       </h3>
       <div style={{
@@ -624,82 +624,82 @@ export default function AdminDashboard({ user, onOpenAuth }) {
         marginBottom: '32px'
       }}>
         {/* Web Intelligence */}
-        <div className="card" style={{ padding: '20px', background: 'rgba(15, 23, 42, 0.7)' }}>
+        <div className="card" style={{ padding: '20px', background: 'rgba(13, 31, 45, 0.7)' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px' }}>
-            <span style={{ fontWeight: '700', color: '#38bdf8', fontSize: '0.9rem' }}>Web / URL Engine</span>
-            <span style={{ fontSize: '0.7rem', color: '#4ade80', background: 'rgba(34, 197, 94, 0.1)', padding: '2px 6px', borderRadius: '4px' }}>
+            <span style={{ fontWeight: '700', color: '#51bbfe', fontSize: '0.9rem' }}>Web / URL Engine</span>
+            <span style={{ fontSize: '0.7rem', color: '#9be0b8', background: 'rgba(34, 197, 94, 0.1)', padding: '2px 6px', borderRadius: '4px' }}>
               {subsystems.web_intelligence?.status || 'ONLINE'}
             </span>
           </div>
-          <div style={{ fontSize: '0.78rem', color: '#94a3b8', display: 'flex', flexDirection: 'column', gap: '8px' }}>
-            <div>Extracted Features: <b style={{ color: '#e2e8f0' }}>{subsystems.web_intelligence?.features_extracted || 22}</b></div>
-            <div>Suspicious TLDs Monitored: <b style={{ color: '#e2e8f0' }}>{subsystems.web_intelligence?.suspicious_tlds_monitored || 14}</b></div>
-            <div>High-Risk Keywords: <b style={{ color: '#e2e8f0' }}>{subsystems.web_intelligence?.high_risk_keywords || 38}</b></div>
-            <div>Avg Latency: <b style={{ color: '#38bdf8' }}>{subsystems.web_intelligence?.avg_inference_latency_ms || 22.4} ms</b></div>
+          <div style={{ fontSize: '0.78rem', color: '#b8c7d4', display: 'flex', flexDirection: 'column', gap: '8px' }}>
+            <div>Extracted Features: <b style={{ color: '#eef3f7' }}>{subsystems.web_intelligence?.features_extracted || 22}</b></div>
+            <div>Suspicious TLDs Monitored: <b style={{ color: '#eef3f7' }}>{subsystems.web_intelligence?.suspicious_tlds_monitored || 14}</b></div>
+            <div>High-Risk Keywords: <b style={{ color: '#eef3f7' }}>{subsystems.web_intelligence?.high_risk_keywords || 38}</b></div>
+            <div>Avg Latency: <b style={{ color: '#51bbfe' }}>{subsystems.web_intelligence?.avg_inference_latency_ms || 22.4} ms</b></div>
           </div>
         </div>
 
         {/* Communication Intelligence */}
-        <div className="card" style={{ padding: '20px', background: 'rgba(15, 23, 42, 0.7)' }}>
+        <div className="card" style={{ padding: '20px', background: 'rgba(13, 31, 45, 0.7)' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px' }}>
             <span style={{ fontWeight: '700', color: '#a78bfa', fontSize: '0.9rem' }}>Communication NLP</span>
-            <span style={{ fontSize: '0.7rem', color: '#4ade80', background: 'rgba(34, 197, 94, 0.1)', padding: '2px 6px', borderRadius: '4px' }}>
+            <span style={{ fontSize: '0.7rem', color: '#9be0b8', background: 'rgba(34, 197, 94, 0.1)', padding: '2px 6px', borderRadius: '4px' }}>
               {subsystems.communication_intelligence?.status || 'ONLINE'}
             </span>
           </div>
-          <div style={{ fontSize: '0.78rem', color: '#94a3b8', display: 'flex', flexDirection: 'column', gap: '8px' }}>
-            <div>Social Engineering Rules: <b style={{ color: '#e2e8f0' }}>{subsystems.communication_intelligence?.social_engineering_rules || 18}</b></div>
-            <div>Urgency Weight Multiplier: <b style={{ color: '#e2e8f0' }}>{subsystems.communication_intelligence?.urgency_weight_multiplier || 1.45}x</b></div>
-            <div>Credential Patterns: <b style={{ color: '#e2e8f0' }}>{subsystems.communication_intelligence?.credential_harvest_patterns || 9}</b></div>
+          <div style={{ fontSize: '0.78rem', color: '#b8c7d4', display: 'flex', flexDirection: 'column', gap: '8px' }}>
+            <div>Social Engineering Rules: <b style={{ color: '#eef3f7' }}>{subsystems.communication_intelligence?.social_engineering_rules || 18}</b></div>
+            <div>Urgency Weight Multiplier: <b style={{ color: '#eef3f7' }}>{subsystems.communication_intelligence?.urgency_weight_multiplier || 1.45}x</b></div>
+            <div>Credential Patterns: <b style={{ color: '#eef3f7' }}>{subsystems.communication_intelligence?.credential_harvest_patterns || 9}</b></div>
             <div>Avg Latency: <b style={{ color: '#a78bfa' }}>{subsystems.communication_intelligence?.avg_inference_latency_ms || 31.8} ms</b></div>
           </div>
         </div>
 
         {/* Multimedia & OCR */}
-        <div className="card" style={{ padding: '20px', background: 'rgba(15, 23, 42, 0.7)' }}>
+        <div className="card" style={{ padding: '20px', background: 'rgba(13, 31, 45, 0.7)' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px' }}>
-            <span style={{ fontWeight: '700', color: '#fb923c', fontSize: '0.9rem' }}>Multimedia & OCR</span>
-            <span style={{ fontSize: '0.7rem', color: '#4ade80', background: 'rgba(34, 197, 94, 0.1)', padding: '2px 6px', borderRadius: '4px' }}>
+            <span style={{ fontWeight: '700', color: '#f3b593', fontSize: '0.9rem' }}>Multimedia & OCR</span>
+            <span style={{ fontSize: '0.7rem', color: '#9be0b8', background: 'rgba(34, 197, 94, 0.1)', padding: '2px 6px', borderRadius: '4px' }}>
               {subsystems.multimedia_document_intelligence?.status || 'ONLINE'}
             </span>
           </div>
-          <div style={{ fontSize: '0.78rem', color: '#94a3b8', display: 'flex', flexDirection: 'column', gap: '8px' }}>
-            <div>OCR Engine: <b style={{ color: '#e2e8f0' }}>{subsystems.multimedia_document_intelligence?.ocr_engine || 'Tesseract v5'}</b></div>
-            <div>PDF Engine: <b style={{ color: '#e2e8f0' }}>{subsystems.multimedia_document_intelligence?.pdf_engine || 'PyMuPDF'}</b></div>
-            <div>Page Render DPI: <b style={{ color: '#e2e8f0' }}>{subsystems.multimedia_document_intelligence?.pdf_page_render_dpi || 150} DPI</b></div>
-            <div>Avg Latency: <b style={{ color: '#fb923c' }}>{subsystems.multimedia_document_intelligence?.avg_inference_latency_ms || 184.5} ms</b></div>
+          <div style={{ fontSize: '0.78rem', color: '#b8c7d4', display: 'flex', flexDirection: 'column', gap: '8px' }}>
+            <div>OCR Engine: <b style={{ color: '#eef3f7' }}>{subsystems.multimedia_document_intelligence?.ocr_engine || 'Tesseract v5'}</b></div>
+            <div>PDF Engine: <b style={{ color: '#eef3f7' }}>{subsystems.multimedia_document_intelligence?.pdf_engine || 'PyMuPDF'}</b></div>
+            <div>Page Render DPI: <b style={{ color: '#eef3f7' }}>{subsystems.multimedia_document_intelligence?.pdf_page_render_dpi || 150} DPI</b></div>
+            <div>Avg Latency: <b style={{ color: '#f3b593' }}>{subsystems.multimedia_document_intelligence?.avg_inference_latency_ms || 184.5} ms</b></div>
           </div>
         </div>
 
         {/* QR & UPI Payment */}
-        <div className="card" style={{ padding: '20px', background: 'rgba(15, 23, 42, 0.7)' }}>
+        <div className="card" style={{ padding: '20px', background: 'rgba(13, 31, 45, 0.7)' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px' }}>
-            <span style={{ fontWeight: '700', color: '#34d399', fontSize: '0.9rem' }}>QR & UPI Engine</span>
-            <span style={{ fontSize: '0.7rem', color: '#4ade80', background: 'rgba(34, 197, 94, 0.1)', padding: '2px 6px', borderRadius: '4px' }}>
+            <span style={{ fontWeight: '700', color: '#9be0b8', fontSize: '0.9rem' }}>QR & UPI Engine</span>
+            <span style={{ fontSize: '0.7rem', color: '#9be0b8', background: 'rgba(34, 197, 94, 0.1)', padding: '2px 6px', borderRadius: '4px' }}>
               {subsystems.qr_intelligence?.status || 'ONLINE'}
             </span>
           </div>
-          <div style={{ fontSize: '0.78rem', color: '#94a3b8', display: 'flex', flexDirection: 'column', gap: '8px' }}>
-            <div>Detection Engine: <b style={{ color: '#e2e8f0' }}>OpenCV QRCodeDetector</b></div>
-            <div>UPI Fields Parsed: <b style={{ color: '#e2e8f0' }}>pa, pn, am, cu, mc, tr</b></div>
-            <div>Fraud Pattern Rules: <b style={{ color: '#e2e8f0' }}>15 Anomaly Checks</b></div>
-            <div>Avg Latency: <b style={{ color: '#34d399' }}>{subsystems.qr_intelligence?.avg_inference_latency_ms || 44.2} ms</b></div>
+          <div style={{ fontSize: '0.78rem', color: '#b8c7d4', display: 'flex', flexDirection: 'column', gap: '8px' }}>
+            <div>Detection Engine: <b style={{ color: '#eef3f7' }}>OpenCV QRCodeDetector</b></div>
+            <div>UPI Fields Parsed: <b style={{ color: '#eef3f7' }}>pa, pn, am, cu, mc, tr</b></div>
+            <div>Fraud Pattern Rules: <b style={{ color: '#eef3f7' }}>15 Anomaly Checks</b></div>
+            <div>Avg Latency: <b style={{ color: '#9be0b8' }}>{subsystems.qr_intelligence?.avg_inference_latency_ms || 44.2} ms</b></div>
           </div>
         </div>
       </div>
 
       {/* INTERACTIVE MODEL DIAGNOSTIC SANDBOX */}
-      <div className="card" style={{ padding: '28px', background: 'rgba(15, 23, 42, 0.85)', border: '1px solid rgba(56, 189, 248, 0.25)' }}>
+      <div className="card" style={{ padding: '28px', background: 'rgba(13, 31, 45, 0.85)', border: '1px solid rgba(81, 187, 254, 0.25)' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '16px' }}>
           <div>
-            <h3 style={{ fontSize: '1.15rem', fontWeight: '800', margin: 0, color: '#f8fafc' }}>
+            <h3 style={{ fontSize: '1.15rem', fontWeight: '800', margin: 0, color: '#f4f7f9' }}>
               Live Model Feature Diagnostic Sandbox
             </h3>
-            <div style={{ fontSize: '0.78rem', color: '#64748b', marginTop: '4px' }}>
+            <div style={{ fontSize: '0.78rem', color: '#8ea2b2', marginTop: '4px' }}>
               Inspect the raw 22-dimensional feature vector extracted by the pipeline for any test URL in real time
             </div>
           </div>
-          <FileCode size={20} color="#38bdf8" />
+          <FileCode size={20} color="#51bbfe" />
         </div>
 
         <form onSubmit={handleDiagnose} style={{ display: 'flex', gap: '12px', marginBottom: '20px', flexWrap: 'wrap' }}>
@@ -723,12 +723,12 @@ export default function AdminDashboard({ user, onOpenAuth }) {
         </form>
 
         {diagnosticResult && (
-          <div style={{ background: 'rgba(2, 6, 23, 0.8)', padding: '20px', borderRadius: '10px', border: '1px solid rgba(255, 255, 255, 0.08)' }}>
+          <div style={{ background: 'rgba(9, 22, 32, 0.8)', padding: '20px', borderRadius: '10px', border: '1px solid rgba(255, 255, 255, 0.08)' }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '14px' }}>
-              <span style={{ fontSize: '0.8rem', fontWeight: '700', color: '#38bdf8' }}>
+              <span style={{ fontSize: '0.8rem', fontWeight: '700', color: '#51bbfe' }}>
                 EXTRACTED FEATURE BREAKDOWN ({diagnosticResult.extracted_features_count} FEATURES)
               </span>
-              <span style={{ fontSize: '0.72rem', color: '#94a3b8' }}>
+              <span style={{ fontSize: '0.72rem', color: '#b8c7d4' }}>
                 Target: <code>{diagnosticResult.target_url}</code>
               </span>
             </div>
@@ -745,7 +745,7 @@ export default function AdminDashboard({ user, onOpenAuth }) {
                 <div
                   key={item.name}
                   style={{
-                    background: 'rgba(30, 41, 59, 0.6)',
+                    background: 'rgba(28, 49, 64, 0.6)',
                     padding: '8px 12px',
                     borderRadius: '6px',
                     display: 'flex',
@@ -754,8 +754,8 @@ export default function AdminDashboard({ user, onOpenAuth }) {
                     fontSize: '0.78rem'
                   }}
                 >
-                  <span style={{ color: '#94a3b8' }}>{item.name}:</span>
-                  <b style={{ color: item.value > 0 || item.value === true ? '#facc15' : '#e2e8f0' }}>
+                  <span style={{ color: '#b8c7d4' }}>{item.name}:</span>
+                  <b style={{ color: item.value > 0 || item.value === true ? '#e6e49f' : '#eef3f7' }}>
                     {typeof item.value === 'number' && !Number.isInteger(item.value) ? item.value.toFixed(4) : String(item.value)}
                   </b>
                 </div>
@@ -763,10 +763,10 @@ export default function AdminDashboard({ user, onOpenAuth }) {
             </div>
 
             <div style={{ marginTop: '16px', paddingTop: '14px', borderTop: '1px solid rgba(255, 255, 255, 0.08)' }}>
-              <div style={{ fontSize: '0.72rem', color: '#64748b', marginBottom: '6px' }}>
+              <div style={{ fontSize: '0.72rem', color: '#8ea2b2', marginBottom: '6px' }}>
                 RAW NUMERICAL VECTOR INPUT FOR RANDOM FOREST CLASSIFIER:
               </div>
-              <code style={{ fontSize: '0.72rem', color: '#38bdf8', wordBreak: 'break-all', display: 'block', background: 'rgba(0, 0, 0, 0.4)', padding: '10px', borderRadius: '6px' }}>
+              <code style={{ fontSize: '0.72rem', color: '#51bbfe', wordBreak: 'break-all', display: 'block', background: 'rgba(0, 0, 0, 0.4)', padding: '10px', borderRadius: '6px' }}>
                 [{diagnosticResult.feature_vector.join(', ')}]
               </code>
             </div>
