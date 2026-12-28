@@ -21,12 +21,13 @@ import {
   Crosshair,
   BookOpen
 } from 'lucide-react';
-import { api, getAdminKey, setAdminKey } from '../services/api';
+import { api, setAdminKey } from '../services/api';
 import ResearchPaperDetails from './ResearchPaperDetails';
 
-export default function AdminDashboard({ user, onOpenAuth }) {
+export default function AdminDashboard({ user }) {
   const [authorized, setAuthorized] = useState(false);
   const [adminPasscode, setAdminPasscode] = useState('');
+  const [unlockedKey, setUnlockedKey] = useState('');
   const [errorMsg, setErrorMsg] = useState('');
   const [loading, setLoading] = useState(false);
   const [metrics, setMetrics] = useState(null);
@@ -37,42 +38,64 @@ export default function AdminDashboard({ user, onOpenAuth }) {
   const [diagnosing, setDiagnosing] = useState(false);
   const [diagnosticResult, setDiagnosticResult] = useState(null);
 
-  const fetchMetrics = async (customKey = null) => {
+  const fetchMetrics = async (keyToUse) => {
+    if (!keyToUse) {
+      setAuthorized(false);
+      setMetrics(null);
+      setErrorMsg('Please enter the unlock dashboard key.');
+      return;
+    }
+
     setLoading(true);
     setErrorMsg('');
     try {
-      const res = await api.getAdminMetrics(customKey);
+      const res = await api.getAdminMetrics(keyToUse);
       if (res.success) {
         setMetrics(res);
+        setUnlockedKey(keyToUse);
         setAuthorized(true);
-        if (customKey) setAdminKey(customKey);
       } else {
         setAuthorized(false);
+        setMetrics(null);
+        setUnlockedKey('');
         setErrorMsg(res.error || 'Admin authorization failed.');
       }
     } catch (err) {
       setAuthorized(false);
+      setMetrics(null);
+      setUnlockedKey('');
       setErrorMsg('Failed to communicate with Admin Telemetry backend.');
     } finally {
       setLoading(false);
     }
   };
 
+  // Clear any previously saved key so every visit requires the unlock key again
   useEffect(() => {
-    // Check if user is already logged in as admin or has a stored admin key
-    const storedKey = getAdminKey();
-    if (storedKey || (user && (user.role === 'admin' || user.email === 'demo@dsip.ai'))) {
-      fetchMetrics(storedKey);
-    }
+    setAdminKey(null);
+    setAuthorized(false);
+    setMetrics(null);
+    setUnlockedKey('');
+    setAdminPasscode('');
+    setErrorMsg('');
   }, [user]);
 
   const handleUnlockWithKey = (e) => {
     e.preventDefault();
     if (!adminPasscode.trim()) {
-      setErrorMsg('Please enter the owner master key.');
+      setErrorMsg('Please enter the unlock dashboard key.');
       return;
     }
     fetchMetrics(adminPasscode.trim());
+  };
+
+  const handleLock = () => {
+    setAdminKey(null);
+    setAuthorized(false);
+    setMetrics(null);
+    setUnlockedKey('');
+    setAdminPasscode('');
+    setErrorMsg('');
   };
 
   const handleDiagnose = async (e) => {
@@ -80,7 +103,7 @@ export default function AdminDashboard({ user, onOpenAuth }) {
     if (!testUrl.trim()) return;
     setDiagnosing(true);
     try {
-      const res = await api.diagnoseUrlFeatures(testUrl.trim());
+      const res = await api.diagnoseUrlFeatures(testUrl.trim(), unlockedKey);
       if (res.success) {
         setDiagnosticResult(res);
       } else {
@@ -225,7 +248,7 @@ export default function AdminDashboard({ user, onOpenAuth }) {
 
         <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
           <button
-            onClick={() => fetchMetrics()}
+            onClick={() => fetchMetrics(unlockedKey)}
             className="btn btn-secondary"
             style={{ display: 'flex', alignItems: 'center', gap: '8px', padding: '10px 16px', fontSize: '0.85rem' }}
             disabled={loading}
@@ -234,11 +257,7 @@ export default function AdminDashboard({ user, onOpenAuth }) {
             {loading ? 'Refreshing...' : 'Refresh Telemetry'}
           </button>
           <button
-            onClick={() => {
-              setAdminKey(null);
-              setAuthorized(false);
-              setMetrics(null);
-            }}
+            onClick={handleLock}
             className="btn btn-secondary"
             style={{ padding: '10px 14px', fontSize: '0.85rem', color: '#ff9eb2' }}
             title="Lock Dashboard"
@@ -560,10 +579,6 @@ export default function AdminDashboard({ user, onOpenAuth }) {
                 {hyper.dataset_total_samples || 1920} Samples (75/25 Split)
               </div>
             </div>
-          </div>
-
-          <div style={{ marginTop: '16px', background: 'rgba(28, 49, 64, 0.3)', padding: '12px', borderRadius: '8px', border: '1px solid rgba(255, 255, 255, 0.05)', fontSize: '0.75rem', color: '#b8c7d4' }}>
-            <span style={{ color: '#51bbfe', fontWeight: '700' }}>Artifact Storage:</span> <code>intelligence/web_communication/models/url_classifier/url_model.joblib</code>
           </div>
         </div>
       </div>

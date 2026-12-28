@@ -84,7 +84,8 @@ export default function App() {
             {activeTab === 'pdf' && <PdfScanner />}
             {activeTab === 'qr' && <QrScanner />}
             {activeTab === 'history' && <History onViewAnalysis={handleViewAnalysis} />}
-            {activeTab === 'admin' && <AdminDashboard user={user} onOpenAuth={() => setAuthModalOpen(true)} />}
+            {activeTab === 'admin' && user && <AdminDashboard user={user} onOpenAuth={() => setAuthModalOpen(true)} />}
+            {activeTab === 'admin' && !user && <Home onNavigate={setActiveTab} />}
             {activeTab === 'docs' && <Documentation />}
           </>
         )}

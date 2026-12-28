@@ -16,15 +16,19 @@ import {
   Menu,
   X
 } from 'lucide-react';
-import { setAuthToken } from '../services/api';
+import { setAuthToken, setAdminKey } from '../services/api';
 
 export default function Navbar({ activeTab, setActiveTab, user, setUser, onOpenAuth }) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const handleLogout = () => {
     setAuthToken(null);
+    setAdminKey(null);
     setUser(null);
     setMobileMenuOpen(false);
+    if (activeTab === 'admin') {
+      setActiveTab('home');
+    }
   };
 
   const handleNavigate = (tabId) => {
@@ -32,7 +36,7 @@ export default function Navbar({ activeTab, setActiveTab, user, setUser, onOpenA
     setMobileMenuOpen(false);
   };
 
-  const navItems = [
+  const allNavItems = [
     { id: 'home', label: 'Home', icon: Home },
     { id: 'dashboard', label: 'Dashboard', icon: LayoutDashboard },
     { id: 'url', label: 'URL Intel', icon: Globe },
@@ -44,6 +48,9 @@ export default function Navbar({ activeTab, setActiveTab, user, setUser, onOpenA
     { id: 'admin', label: 'Model Intel', icon: Cpu, isRestricted: true },
     { id: 'docs', label: 'Docs', icon: BookOpen },
   ];
+
+  // Model Intel is only visible to signed-in users (and still requires the unlock key)
+  const navItems = allNavItems.filter((item) => !item.isRestricted || Boolean(user));
 
   const getButtonStyle = (item, isActive, isMobile = false) => ({
     background: isActive

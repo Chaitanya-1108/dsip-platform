@@ -104,14 +104,40 @@ def test_dashboard_and_history_endpoints(client):
         assert pdf_res.headers['Content-Type'] == 'application/pdf'
 
 def test_admin_metrics_unauthorized_blocked(client):
-    # Non-authenticated user should be blocked with 403
+    # Non-authenticated user should be blocked with 401
     res = client.get('/api/admin/metrics')
-    assert res.status_code == 403
+    assert res.status_code == 401
     assert res.json['success'] is False
 
+    # Key alone without signed-in JWT must also be blocked with 401
+    res_key_only = client.get('/api/admin/metrics', headers={'X-Admin-Key': 'DSIP-MASTER-ADMIN-2026'})
+    assert res_key_only.status_code == 401
+    assert res_key_only.json['success'] is False
+
+def _get_auth_token(client):
+    email = f"admin_check_{id(client)}@dsip.ai"
+    client.post('/api/auth/register', json={
+        'name': 'Admin Check',
+        'email': email,
+        'password': 'SecurePassword2026!'
+    })
+    login_res = client.post('/api/auth/login', json={
+        'email': email,
+        'password': 'SecurePassword2026!'
+    })
+    return login_res.json['token']
+
 def test_admin_metrics_authorized_with_key(client):
-    # Authorized owner with Master Admin Key
-    res = client.get('/api/admin/metrics', headers={'X-Admin-Key': 'DSIP-MASTER-ADMIN-2026'})
+    token = _get_auth_token(client)
+    # Signed-in JWT alone without unlock key must be blocked with 403
+    res_no_key = client.get('/api/admin/metrics', headers={'Authorization': f'Bearer {token}'})
+    assert res_no_key.status_code == 403
+
+    # Signed-in JWT + valid unlock key succeeds
+    res = client.get('/api/admin/metrics', headers={
+        'Authorization': f'Bearer {token}',
+        'X-Admin-Key': 'DSIP-MASTER-ADMIN-2026'
+    })
     assert res.status_code == 200
     data = res.json
     assert data['success'] is True
@@ -121,8 +147,12 @@ def test_admin_metrics_authorized_with_key(client):
     assert 'subsystem_parameters' in data
 
 def test_admin_diagnose_endpoint(client):
+    token = _get_auth_token(client)
     res = client.post('/api/admin/diagnose',
-        headers={'X-Admin-Key': 'DSIP-MASTER-ADMIN-2026'},
+        headers={
+            'Authorization': f'Bearer {token}',
+            'X-Admin-Key': 'DSIP-MASTER-ADMIN-2026'
+        },
         json={'url': 'http://192.168.1.1/login-verify-paypal.com'}
     )
     assert res.status_code == 200

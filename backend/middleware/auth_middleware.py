@@ -60,25 +60,16 @@ def optional_token(f):
     return decorated
 
 def admin_required(f):
-    """Decorator to enforce Admin/Owner access only."""
+    """Decorator requiring BOTH a valid signed-in user JWT AND the unlock dashboard key."""
     @wraps(f)
     def decorated(*args, **kwargs):
-        # 1. Allow access via Master Admin Key (set ADMIN_MASTER_KEY env var when deploying)
-        admin_key = request.headers.get('X-Admin-Key')
-        configured_key = current_app.config.get('ADMIN_MASTER_KEY', '')
-        if admin_key and configured_key and hmac.compare_digest(admin_key, configured_key):
-            admin_user = User.query.filter_by(role='admin').first()
-            if not admin_user:
-                admin_user = User(id=1, name="System Owner", email="admin@dsip.ai", role="admin")
-            return f(admin_user, *args, **kwargs)
-
-        # 2. Check JWT Bearer token
+        # 1. Require a signed-in user (valid JWT Bearer token)
         auth_header = request.headers.get('Authorization')
         if not auth_header or not auth_header.startswith('Bearer '):
             return jsonify({
                 'success': False,
-                'error': 'Admin authorization required. This dashboard is accessible to the system owner only.'
-            }), 403
+                'error': 'Please sign in first to access Model Intel.'
+            }), 401
 
         token = auth_header.split(' ')[1]
         payload = decode_token(token)
@@ -89,11 +80,13 @@ def admin_required(f):
         if not user:
             return jsonify({'success': False, 'error': 'User account not found.'}), 401
 
-        is_admin = (getattr(user, 'role', 'user') == 'admin') or (user.email in ['demo@dsip.ai', 'admin@dsip.ai'])
-        if not is_admin:
+        # 2. Always require the unlock dashboard key, even for signed-in admins
+        admin_key = request.headers.get('X-Admin-Key')
+        configured_key = current_app.config.get('ADMIN_MASTER_KEY', '')
+        if not admin_key or not configured_key or not hmac.compare_digest(admin_key, configured_key):
             return jsonify({
                 'success': False,
-                'error': 'Access Denied: This dashboard is strictly restricted to the platform owner/administrator.'
+                'error': 'Valid unlock dashboard key required to open Model Intel.'
             }), 403
 
         return f(user, *args, **kwargs)
